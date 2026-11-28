@@ -79,7 +79,7 @@
       '
     href: https://github.com/eustasy/.normal/releases/tag/5.0
     release_date: '2026-10-29T05:33:26+00:00'
-    timeago: 4 weeks ago
+    timeago: 1 month ago
     title: Bellini (5.0)
     version: '5.0'
   - body: 'Python moves to the current stable release, and the pinned third-party
@@ -100,7 +100,7 @@
       '
     href: https://github.com/eustasy/.normal/releases/tag/4.0beta17
     release_date: '2026-10-29T05:29:38+00:00'
-    timeago: 4 weeks ago
+    timeago: 1 month ago
     title: Appletini (4.0beta17)
     version: 4.0beta17
   - body: "Workflow linting moves into its own always-installed workflow, and Dependabot\
@@ -439,7 +439,7 @@
         \n**Full Changelog**: https://github.com/eustasy/Bubbly/compare/3.0...3.1\n"
       href: https://github.com/eustasy/Bubbly/releases/tag/3.1
       release_date: '2026-10-29T07:17:12+00:00'
-      timeago: 4 weeks ago
+      timeago: 1 month ago
       title: Domitian (3.1)
       version: '3.1'
   default_branch: main
@@ -467,7 +467,7 @@
       \ https://github.com/eustasy/Bubbly/compare/3.0...3.1\n"
     href: https://github.com/eustasy/Bubbly/releases/tag/3.1
     release_date: '2026-10-29T07:17:12+00:00'
-    timeago: 4 weeks ago
+    timeago: 1 month ago
     title: Domitian (3.1)
     version: '3.1'
   - body: "Bubbly 3.0 is a rebuild rather than a refresh. The TLS configuration is\
@@ -848,7 +848,7 @@
       \n"
     href: https://github.com/eustasy/Colors.css/releases/tag/2.1.2
     release_date: '2026-10-29T05:45:55+00:00'
-    timeago: 4 weeks ago
+    timeago: 1 month ago
     title: 2.1.2
     version: 2.1.2
   - body: 'The combined `colors.css` now declares every palette in a single `:root`
@@ -1057,7 +1057,7 @@
         \n"
       href: https://github.com/eustasy/Phoenix/releases/tag/v5.1
       release_date: '2026-10-31T02:21:57+00:00'
-      timeago: 3 weeks ago
+      timeago: 4 weeks ago
       title: Boulevard (v5.1)
       version: v5.1
   - is_default: false
@@ -1152,7 +1152,7 @@
       \ https://github.com/eustasy/Phoenix/compare/v5.0...v5.1\n\n"
     href: https://github.com/eustasy/Phoenix/releases/tag/v5.1
     release_date: '2026-10-31T02:21:57+00:00'
-    timeago: 3 weeks ago
+    timeago: 4 weeks ago
     title: Boulevard (v5.1)
     version: v5.1
   - body: "Phoenix 5.0 is the first stable release of a ground-up rebuild. The whole\
@@ -2251,7 +2251,7 @@
       \ image as before. Tests run on PHP 8.2 to 8.6.\n\n**Full Changelog**: https://github.com/eustasy/authenticatron/compare/v4.1.2...4.2\n"
     href: https://github.com/eustasy/authenticatron/releases/tag/4.2
     release_date: '2026-10-29T06:51:38+00:00'
-    timeago: 4 weeks ago
+    timeago: 1 month ago
     title: 4.2 - Mandate
     version: '4.2'
   - body: "Security fixes for the example pages. The library itself, `src/authenticatron.php`,\
@@ -2271,7 +2271,7 @@
       \n"
     href: https://github.com/eustasy/authenticatron/releases/tag/v4.1.2
     release_date: '2026-10-29T06:26:53+00:00'
-    timeago: 4 weeks ago
+    timeago: 1 month ago
     title: v4.1.2 - Oath with Patch 2
     version: v4.1.2
   - body: "### Package Changes\r\n  BUGFIX: `Authenticatron::getCode()` now throws\
@@ -2406,7 +2406,7 @@
       \ release before v1\r\n"
     href: https://github.com/eustasy/authenticatron/releases/tag/0.6
     release_date: '2014-11-30T22:38:11+00:00'
-    timeago: 11 years ago
+    timeago: 12 years ago
     title: Settle
     version: '0.6'
   - body: "- FEATURE: Authentricatron_New\r\n- FEATURE: Documentation\r\n- FEATURE:\
@@ -2561,7 +2561,7 @@
       '
     href: https://github.com/eustasy/browning/releases/tag/1.32
     release_date: '2026-10-29T07:39:29+00:00'
-    timeago: 4 weeks ago
+    timeago: 1 month ago
     title: Browning (1.32)
     version: '1.32'
   - body: "A ground-up rewrite from a single global function into a small, namespaced,\
@@ -2752,7 +2752,7 @@
       \n"
     href: https://github.com/eustasy/jQuery.leanModal2/releases/tag/2.6.5
     release_date: '2026-10-29T05:58:49+00:00'
-    timeago: 4 weeks ago
+    timeago: 1 month ago
     title: Julian - with Patch 5
     version: 2.6.5
   - body: "- Fix #17: Mobile view is not optimized.\r\n- Fix #10: Documentation doesn't\
