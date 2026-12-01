@@ -101,7 +101,7 @@
       {
         "version": "4.0beta8",
         "release_date": "2026-05-31T19:39:53+00:00",
-        "timeago": "5 months ago",
+        "timeago": "6 months ago",
         "title": "Appletini (4.0beta8)",
         "body": "- [Update PHP setup action to version 2.37.1](https://github.com/eustasy/.normal/commit/dbaf28edc1ed82f91790c7ede5ea6ad2fd06641c)\r\n- [Add step to install PHP dependencies with Composer](https://github.com/eustasy/.normal/commit/ede47cc0ed0c51c73e0ac8f6d15c0d0752cb4612)\r\n- [Update files finding for html/xml](https://github.com/eustasy/.normal/commit/d748b4e6736e6543e53145b6b8dcd4b64ece56c2)\r\n- [Update markdownlint configuration for line length](https://github.com/eustasy/.normal/commit/5387aff82f59111debfad7700b6508797024ad4d)\r\n- [Variable dependabot](https://github.com/eustasy/.normal/commit/185694affcd35a6134e8975754140b0554909176)\r\n\r\n**Full Changelog**: https://github.com/eustasy/.normal/compare/4.0beta7...4.0beta8",
         "href": "https://github.com/eustasy/.normal/releases/tag/4.0beta8"
@@ -109,7 +109,7 @@
       {
         "version": "4.0beta7",
         "release_date": "2026-05-31T10:51:26+00:00",
-        "timeago": "5 months ago",
+        "timeago": "6 months ago",
         "title": "Appletini (4.0beta7)",
         "body": "- Fix incorrect install of .sh workflow.\r\n- Print comments to terminal when installing workflows and dependabot.\r\n\r\n**Full Changelog**: https://github.com/eustasy/.normal/compare/4.0beta6...4.0beta7",
         "href": "https://github.com/eustasy/.normal/releases/tag/4.0beta7"
@@ -117,7 +117,7 @@
       {
         "version": "4.0beta6",
         "release_date": "2026-05-31T10:31:27+00:00",
-        "timeago": "5 months ago",
+        "timeago": "6 months ago",
         "title": "Appletini (4.0beta6)",
         "body": "- Expand exclusions\r\n- Do not install json workflow for machine generated files\r\n\r\n**Full Changelog**: https://github.com/eustasy/.normal/compare/4.0beta5...4.0beta6",
         "href": "https://github.com/eustasy/.normal/releases/tag/4.0beta6"
@@ -125,7 +125,7 @@
       {
         "version": "4.0beta5",
         "release_date": "2026-05-31T09:49:47+00:00",
-        "timeago": "5 months ago",
+        "timeago": "6 months ago",
         "title": "Appletini (4.0beta5)",
         "body": "- Add `workflow_dispatch`\r\n- Remove `semgrep`\r\n- Fix exclude patterns\r\n- Cleanup old workflows in install\r\n\r\n**Full Changelog**: https://github.com/eustasy/.normal/compare/4.0beta4...4.0beta5",
         "href": "https://github.com/eustasy/.normal/releases/tag/4.0beta5"
@@ -133,7 +133,7 @@
       {
         "version": "4.0beta4",
         "release_date": "2026-05-31T19:43:40+00:00",
-        "timeago": "5 months ago",
+        "timeago": "6 months ago",
         "title": "Appletini (4.0beta4)",
         "body": "- Reduce to one linter per language by @lewisgoddard in https://github.com/eustasy/.normal/pull/27\r\n\r\n**Full Changelog**: https://github.com/eustasy/.normal/compare/4.0beta3...4.0beta4",
         "href": "https://github.com/eustasy/.normal/releases/tag/4.0beta4"
@@ -149,7 +149,7 @@
       {
         "version": "4.0beta2",
         "release_date": "2026-05-02T02:05:39+00:00",
-        "timeago": "6 months ago",
+        "timeago": "7 months ago",
         "title": "Appletini (4.0beta2)",
         "body": "## What's Changed\r\n* Refactor install.sh: consolidate rm, fix glob copy, loop workflows by @Copilot in https://github.com/eustasy/.normal/pull/24\r\n\r\n\r\n**Full Changelog**: https://github.com/eustasy/.normal/compare/4.0beta1...4.0beta2",
         "href": "https://github.com/eustasy/.normal/releases/tag/4.0beta2"
@@ -157,7 +157,7 @@
       {
         "version": "4.0beta1",
         "release_date": "2026-05-01T22:43:30+00:00",
-        "timeago": "6 months ago",
+        "timeago": "7 months ago",
         "title": "Appletini (4.0beta1)",
         "body": "Complete rebuild. Migrates from CodeClimate + ESLint to [Qlty](https://qlty.sh) with per-language CI workflows.\r\n\r\n### What's new\r\n\r\n**16 CI workflows** replacing the single `normal.yml`:\r\n`security`, `sh`, `sql`, `css`, `md`, `json`, `yaml`, `env`, `xml`, `html`, `js`, `python`, `php`\r\nplus `test-js`, `test-python`, `test-php` (disabled by default — remove `if: false` to activate).\r\n\r\n**New toolchain:**\r\n\r\n| Replaced | With |\r\n|----------|------|\r\n| CodeClimate | Qlty (`qlty.toml`) |\r\n| ESLint | OXC (`oxlint.json`) |\r\n| mdlrc / mdlrc.style.rb | markdownlint |\r\n| Per-repo Prettier configs | Centralised `.qlty/configs/.prettierrc.json` |\r\n| — | Ruff (Python lint + format) |\r\n| — | sqlfluff (SQL lint + format, default dialect: mysql) |\r\n| — | php-cs-fixer, phpstan, phpmd |\r\n| — | VS Code `settings.json` (format-on-save) |\r\n\r\n**Languages added:** Python, TypeScript, SCSS, YAML, XML, `.env`\r\n\r\n**Dependabot** now covers `github-actions`, `npm`, `composer`, and `pip`.\r\n\r\n### Breaking changes\r\n\r\n- Requires [connecting the repo on qlty.sh](https://qlty.sh) (replaces Code Climate webhook)\r\n- `.codeclimate.yml`, `.eslintrc.json`, `.eslintignore`, `.stylelintrc.json`, `.stylelintignore`, `.mdlrc`, `.mdlrc.style.rb` are deleted by `install.sh`\r\n- `normal.yml` workflow is deleted and replaced; existing branch protection rules pointing to it will need updating\r\n\r\n### Upgrade\r\n\r\n```bash\r\ngit clone https://github.com/eustasy/.normal.git &&\r\ncp .normal/install.sh install.sh &&\r\nchmod 755 install.sh &&\r\n./install.sh &&\r\nrm install.sh &&\r\nrm -Rf .normal\r\ngit add -A\r\ngit commit -m \"Migrate to eustasy/.Normal 4.0beta1\"\r\ngit push\r\n```\r\n\r\nThen add `QLTY_COVERAGE_TOKEN` to repo secrets if using test workflows.\r\n\r\n**Full Changelog**: https://github.com/eustasy/.normal/compare/3.0.1...4.0beta1",
         "href": "https://github.com/eustasy/.normal/releases/tag/4.0beta1"
@@ -487,7 +487,7 @@
       {
         "version": "2.1.1",
         "release_date": "2026-06-01T11:14:25+00:00",
-        "timeago": "5 months ago",
+        "timeago": "6 months ago",
         "title": "2.1.1",
         "body": "The combined `colors.css` now declares every palette in a single `:root` block, and the demo page's JavaScript is split into modules.\n\n- `colors.css` and `colors.min.css` now declare all palette variables in one `:root` block instead of seven, followed by the utility classes. Variable names, values and classes are unchanged. Apart from their version header, the individual palette files are unchanged too.\n- The demo page's `app.js` is split into `dom.js`, `render.js` and `search.js`, and `data.js` is renamed to `data.min.js`.\n- Fixed 14 HTML-Validate errors on the demo page, and the stylelint errors in `assets/styles.css`.\n- Installed eustasy/.Normal 4.0beta8. It adds lint and format CI for CSS, HTML, JS, JSON, Markdown and Python, plus security scanning. The palette data, Python utilities and Markdown are reformatted to match, with no change to any color.\n- The build workflow no longer persists checkout credentials.\n\n**Full Changelog**: https://github.com/eustasy/Colors.css/compare/2.1.0...2.1.1\n",
         "href": "https://github.com/eustasy/Colors.css/releases/tag/2.1.1"
@@ -641,7 +641,7 @@
         "release": {
           "version": "v5.1",
           "release_date": "2026-10-31T02:21:57+00:00",
-          "timeago": "4 weeks ago",
+          "timeago": "1 month ago",
           "title": "Boulevard (v5.1)",
           "body": "Minor update introducing customizable branding for the public pages, and an admin panel that can be hosted under alternative paths and filenames.\n\n_Upgrading from 5.0 needs no schema or configuration changes._\n\n### Feature\n\n- FEATURE: **Rebrand the public pages** ([#79](https://github.com/eustasy/phoenix/issues/79)). `public_favicon`, `public_mark` and `public_wordmark` replace Phoenix's favicon, flame mark and name on the torrent index, stats and magnet pages. The wordmark also names the site in their titles (`Torrent Index — Ashrise`). All three are empty by default, and the admin panel and login always keep Phoenix's branding. Serve the images from the tracker's own site, because the public pages' Content Security Policy only loads same-origin images. See [CONFIGURATION.md](CONFIGURATION.md#public-page-branding).\n- FEATURE: **`admin.php` can be renamed.** Redirects inside the admin panel now resolve against whatever the script is called, so `public/admin.php` can be moved to a hard-to-guess name and rate-limited, as an alternative to removing it after setup. See [README.md](README.md), [APACHE.md](APACHE.md) and [NGINX.md](NGINX.md).\n\n### Improvement\n\n- IMPROVEMENT: The public header gets the admin sidebar's red treatment, and the public page titles match the new wordmark.\n- IMPROVEMENT: The optional 2FA works with **authenticatron 4.2**, which makes enrolment QR codes with an MIT/Apache-licensed library instead of a GPL one. `composer update eustasy/authenticatron` picks it up, and it needs `ext-mbstring`.\n\n### Bugfix\n\n- BUGFIX: **The client chart keeps its sort order** ([#82](https://github.com/eustasy/phoenix/issues/82)). A client with a numeric name, like `53`, jumped to the top of the chart, and each bar's versions came out oldest first.\n- BUGFIX: **The client chart's popup opens anywhere along a row** ([#88](https://github.com/eustasy/phoenix/issues/88)), not only over the bar, so a client with a handful of downloads can be read next to one with hundreds of thousands. It also names the right unit: completed downloads on the all-time view, and peers elsewhere.\n- BUGFIX: The sidebar's server gauges are readable on the red sidebar in light mode ([#83](https://github.com/eustasy/phoenix/issues/83)).\n- BUGFIX: The Clients table says when the filter matches nothing, instead of showing only its header ([#86](https://github.com/eustasy/phoenix/issues/86)).\n\n### Documentation\n\n- DOCS: **[DEPENDENCIES.md](DEPENDENCIES.md)** lists every server, Composer and client dependency, whether it's required, recommended or optional, and where each is declared.\n- DOCS: The recovery step for setting the admin password hash reads the password from input, so the shell and PHP can't alter a `!` or `$` in it. See [RECOVERY.md](RECOVERY.md).\n\n### Maintenance\n\n- MAINTENANCE: Install eustasy/.Normal 5.0, keeping Phoenix's MariaDB-backed test and smoke workflows. Markdown and shell scripts are formatted with Qlty, and YAML linting excludes the deployed workflow configs.\n- MAINTENANCE: Bump `qltysh/qlty-action/coverage` to 2.5.0 and, in the smoke workflow, `shivammathur/setup-php` to 2.40.0.\n- MAINTENANCE: Bump Lucide to 1.65.0 and Chart.js to 4.6.1.\n- MAINTENANCE: The Docker dev image runs PHP 8.5, and Dependabot also watches the Dockerfile and compose file.\n- MAINTENANCE: PHPUnit 13 is allowed alongside 11 and 12, so each supported PHP version tests with the newest PHPUnit it can run.\n- MAINTENANCE: The PHP test and smoke workflows run on the same paths, so their combined coverage report stays complete.\n\n**Full Changelog**: https://github.com/eustasy/Phoenix/compare/v5.0...v5.1\n\n",
           "href": "https://github.com/eustasy/Phoenix/releases/tag/v5.1"
@@ -665,7 +665,7 @@
       {
         "version": "v5.1",
         "release_date": "2026-10-31T02:21:57+00:00",
-        "timeago": "4 weeks ago",
+        "timeago": "1 month ago",
         "title": "Boulevard (v5.1)",
         "body": "Minor update introducing customizable branding for the public pages, and an admin panel that can be hosted under alternative paths and filenames.\n\n_Upgrading from 5.0 needs no schema or configuration changes._\n\n### Feature\n\n- FEATURE: **Rebrand the public pages** ([#79](https://github.com/eustasy/phoenix/issues/79)). `public_favicon`, `public_mark` and `public_wordmark` replace Phoenix's favicon, flame mark and name on the torrent index, stats and magnet pages. The wordmark also names the site in their titles (`Torrent Index — Ashrise`). All three are empty by default, and the admin panel and login always keep Phoenix's branding. Serve the images from the tracker's own site, because the public pages' Content Security Policy only loads same-origin images. See [CONFIGURATION.md](CONFIGURATION.md#public-page-branding).\n- FEATURE: **`admin.php` can be renamed.** Redirects inside the admin panel now resolve against whatever the script is called, so `public/admin.php` can be moved to a hard-to-guess name and rate-limited, as an alternative to removing it after setup. See [README.md](README.md), [APACHE.md](APACHE.md) and [NGINX.md](NGINX.md).\n\n### Improvement\n\n- IMPROVEMENT: The public header gets the admin sidebar's red treatment, and the public page titles match the new wordmark.\n- IMPROVEMENT: The optional 2FA works with **authenticatron 4.2**, which makes enrolment QR codes with an MIT/Apache-licensed library instead of a GPL one. `composer update eustasy/authenticatron` picks it up, and it needs `ext-mbstring`.\n\n### Bugfix\n\n- BUGFIX: **The client chart keeps its sort order** ([#82](https://github.com/eustasy/phoenix/issues/82)). A client with a numeric name, like `53`, jumped to the top of the chart, and each bar's versions came out oldest first.\n- BUGFIX: **The client chart's popup opens anywhere along a row** ([#88](https://github.com/eustasy/phoenix/issues/88)), not only over the bar, so a client with a handful of downloads can be read next to one with hundreds of thousands. It also names the right unit: completed downloads on the all-time view, and peers elsewhere.\n- BUGFIX: The sidebar's server gauges are readable on the red sidebar in light mode ([#83](https://github.com/eustasy/phoenix/issues/83)).\n- BUGFIX: The Clients table says when the filter matches nothing, instead of showing only its header ([#86](https://github.com/eustasy/phoenix/issues/86)).\n\n### Documentation\n\n- DOCS: **[DEPENDENCIES.md](DEPENDENCIES.md)** lists every server, Composer and client dependency, whether it's required, recommended or optional, and where each is declared.\n- DOCS: The recovery step for setting the admin password hash reads the password from input, so the shell and PHP can't alter a `!` or `$` in it. See [RECOVERY.md](RECOVERY.md).\n\n### Maintenance\n\n- MAINTENANCE: Install eustasy/.Normal 5.0, keeping Phoenix's MariaDB-backed test and smoke workflows. Markdown and shell scripts are formatted with Qlty, and YAML linting excludes the deployed workflow configs.\n- MAINTENANCE: Bump `qltysh/qlty-action/coverage` to 2.5.0 and, in the smoke workflow, `shivammathur/setup-php` to 2.40.0.\n- MAINTENANCE: Bump Lucide to 1.65.0 and Chart.js to 4.6.1.\n- MAINTENANCE: The Docker dev image runs PHP 8.5, and Dependabot also watches the Dockerfile and compose file.\n- MAINTENANCE: PHPUnit 13 is allowed alongside 11 and 12, so each supported PHP version tests with the newest PHPUnit it can run.\n- MAINTENANCE: The PHP test and smoke workflows run on the same paths, so their combined coverage report stays complete.\n\n**Full Changelog**: https://github.com/eustasy/Phoenix/compare/v5.0...v5.1\n\n",
         "href": "https://github.com/eustasy/Phoenix/releases/tag/v5.1"
@@ -942,7 +942,7 @@
       {
         "version": "v4.1.1",
         "release_date": "2026-05-31T21:00:55+00:00",
-        "timeago": "5 months ago",
+        "timeago": "6 months ago",
         "title": "v4.1.1 - Oath with Patch 1",
         "body": "### Package Changes\r\n  BUGFIX: `Authenticatron::getCode()` now throws a `RuntimeException` if `unpack()` fails to decode the HMAC value, instead of silently continuing with an invalid result.\r\n  IMPROVEMENT: `Authenticatron::makeSecret()` now guards the requested length with `max(1, $length)`, preventing `random_bytes()` from being called with a non-positive value.\r\n  IMPROVEMENT: Type-safety hardening across `src/authenticatron.php` to satisfy strict static analysis (PHPStan) — explicit string/int casts in the Base32 decode and code-generation paths,\r\n  plus array-shape PHPDoc annotations (`@return array<int, string>` and `array{Secret: string, URL: string, QR: string|null}`) on `getCodesInRange()` and `new()`.\r\n\r\n  ### Supporting Changes\r\n  SECURITY: Set `persist-credentials: false` on `actions/checkout` in CI so the `GITHUB_TOKEN` is no longer persisted into the workspace and cannot leak through workflow artifacts.\r\n  SECURITY: Pin `shivammathur/setup-php` to a full commit SHA (`accd6127…` / v2.37.0) instead of the floating `@v2` tag, hardening against supply-chain tampering of the action.\r\n  MAINTENANCE: Adopt the shared `eustasy/.Normal` tooling baseline — `.editorconfig`, `.vscode` settings, qlty configs, and css / markdown / php / security / test workflows.\r\n  MAINTENANCE: Migrate test reporting to qlty.sh; add a root `phpunit.xml`, retire the standalone `test-composer.yml` workflow, and surface maintainability/coverage badges in the README.\r\n  MAINTENANCE: Stop tracking `composer.lock` (this is a library, not an application).\r\n  MAINTENANCE: Format the codebase with php-cs-fixer and markdownlint.\r\n\r\n**Full Changelog**: https://github.com/eustasy/authenticatron/compare/v4.1.0...v4.1.1",
         "href": "https://github.com/eustasy/authenticatron/releases/tag/v4.1.1"
@@ -1115,7 +1115,7 @@
       {
         "version": "1.31",
         "release_date": "2026-05-31T15:38:03+00:00",
-        "timeago": "5 months ago",
+        "timeago": "6 months ago",
         "title": "Browning (1.31)",
         "body": "A ground-up rewrite from a single global function into a small, namespaced, dependency-injected library. This is a breaking release : the `Browning()` / `Recaptcha_Verify()` functions and the `global $Browning` config are gone, replaced by classes you construct with your config.\r\n\r\n## ⚠️ Breaking changes\r\n\r\n- Requires PHP 8.1+ (was 7.4). Now declares `ext-curl` (was `lib-curl`).\r\n- No more global functions or `global $Browning` — configuration is injected into classes instead.\r\n- PSR-4 autoloading under `Eustasy\\Browning\\` (replaces the files autoloader).\r\n- The config file now returns an array instead of populating globals.\r\n- Installs as `composer require eustasy/browning`.\r\n\r\n### Migration\r\n\r\n#### Sending email\r\n\r\n```php\r\n// Before (v0.30)\r\nrequire 'config/browning.php';                 // set global $Browning\r\n$mail = Browning('to@example.com', 'Subject', 'Body');\r\nif ($mail['Success']) { /* ... */ }\r\n\r\n// After (v1.31)\r\nuse Eustasy\\Browning\\Mailer;\r\n$config = require 'config/browning.php';        // returns an array\r\n$result = Mailer::fromArray($config)->send('to@example.com', 'Subject', 'Body');\r\nif ($result->success) { /* ... */ } else { echo $result->error; }\r\n```\r\n\r\n#### reCAPTCHA\r\n\r\n```php\r\n// Before\r\n$v = Recaptcha_Verify($secret, $_POST['g-recaptcha-response'], $_SERVER['REMOTE_ADDR']);\r\nif ($v['Success']) { /* ... */ }\r\n\r\n// After\r\nuse Eustasy\\Browning\\Recaptcha;\r\n$v = Recaptcha::fromArray($config)->verify($_POST['g-recaptcha-response'] ?? null, $_SERVER['REMOTE_ADDR'] ?? null);\r\nif ($v->success) { /* ... */ }\r\n```\r\n\r\n## ✨ What's new\r\n\r\n- New Mailer and Recaptcha classes with typed value-object results (`Result`, `RecaptchaResult`) `->success`, `->error`, `->errorCodes`.\r\n- A Transport interface + default `CurlTransport`: the cURL call is injectable, so it can be swapped (e.g. for tests) without touching the network.\r\n- `Mailer::fromArray()` / `Recaptcha::fromArray()` build straight from the config array.\r\n- Friendly-vs-technical error messages via a debug flag (`Mailer::fromArray($config, debug: true)`).\r\n\r\n### 🧪 Quality\r\n\r\n- New PHPUnit suite (23 tests) : logic unit-tested through a fake transport, plus a real-cURL integration test.\r\n- Fully type-hinted; PHPStan-clean through max.\r\n- The Test (PHP) workflow is enabled (PHP 8.3–8.6, coverage to Qlty).\r\n\r\n### 📝 Docs\r\n\r\n- README rewritten for the new API.\r\n- Config ships as `config/browning.default.php` : copy it to your own location and fill it in.\r\n\r\n**Full Changelog**: https://github.com/eustasy/browning/compare/0.30...1.31",
         "href": "https://github.com/eustasy/browning/releases/tag/1.31"
@@ -1171,7 +1171,7 @@
       {
         "version": "0.24",
         "release_date": "2014-12-03T14:41:36+00:00",
-        "timeago": "11 years ago",
+        "timeago": "12 years ago",
         "title": "White (0.24)",
         "body": "Massive code clean-up and re-write. **Breaking**\r\n",
         "href": "https://github.com/eustasy/browning/releases/tag/0.24"
