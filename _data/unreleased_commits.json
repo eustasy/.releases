@@ -6,7 +6,7 @@
       {
         "name": "main",
         "is_default": true,
-        "new_commits": 3,
+        "new_commits": 4,
         "release": {
           "version": "5.1",
           "release_date": "2026-11-12T10:50:43+00:00",
@@ -93,7 +93,7 @@
       {
         "version": "4.0beta9",
         "release_date": "2026-06-01T18:31:19+00:00",
-        "timeago": "5 months ago",
+        "timeago": "6 months ago",
         "title": "Appletini (4.0beta9)",
         "body": "* Ignore more Qlty.sh files\r\n* Ignore `**/.venv/**`\r\n* Ignore `*.lock`\r\n* Do not install XML just for `phpunit.xml`\r\n* Add htmlvalidate config\r\n* Drop bandit, ruff does that already\r\n\r\n**Full Changelog**: https://github.com/eustasy/.normal/compare/4.0beta8...4.0beta9",
         "href": "https://github.com/eustasy/.normal/releases/tag/4.0beta9"
@@ -141,7 +141,7 @@
       {
         "version": "4.0beta3",
         "release_date": "2026-05-02T04:30:58+00:00",
-        "timeago": "6 months ago",
+        "timeago": "7 months ago",
         "title": "Appletini (4.0beta3)",
         "body": "- Remove PHPMD\r\n- Add `prettier/plugin-xml`\r\n\r\n**Full Changelog**: https://github.com/eustasy/.normal/compare/4.0beta2...4.0beta3",
         "href": "https://github.com/eustasy/.normal/releases/tag/4.0beta3"
@@ -637,7 +637,7 @@
       {
         "name": "main",
         "is_default": true,
-        "new_commits": 1,
+        "new_commits": 3,
         "release": {
           "version": "v5.1",
           "release_date": "2026-10-31T02:21:57+00:00",
@@ -1248,7 +1248,7 @@
       {
         "version": "2.6.4",
         "release_date": "2026-05-03T01:50:17+00:00",
-        "timeago": "6 months ago",
+        "timeago": "7 months ago",
         "title": "Julian - with Patch 4",
         "body": "- Fix #17: Mobile view is not optimized.\r\n- Fix #10: Documentation doesn't mention how modals are linked.\r\n- Fix #8: Documentation doesn't mention embedding from jsDelivr.\r\n- Security: DOM text reinterpreted as HTML.\r\n\r\n**Full Changelog**: https://github.com/eustasy/jQuery.leanModal2/compare/2.6.3...2.6.4",
         "href": "https://github.com/eustasy/jQuery.leanModal2/releases/tag/2.6.4"
