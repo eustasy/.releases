@@ -1936,7 +1936,7 @@
       [Compare v4.0beta3 with v4.0beta1](https://github.com/eustasy/Phoenix/compare/v4.0beta1...v4.0beta3)\n"
     href: https://github.com/eustasy/Phoenix/releases/tag/v4.0beta3
     release_date: '2026-06-04T17:36:53+00:00'
-    timeago: 5 months ago
+    timeago: 6 months ago
     title: Avenue (v4.0beta3)
     version: v4.0beta3
   - body: "A structural-refinement cut on the way to 4.0: finalise the file-naming\
@@ -2677,7 +2677,7 @@
   - body: "First Working Open-Source Release\r\n"
     href: https://github.com/eustasy/browning/releases/tag/0.20
     release_date: '2013-12-07T15:33:49+00:00'
-    timeago: 12 years ago
+    timeago: 13 years ago
     title: Jones (0.20)
     version: '0.20'
 - branches:
