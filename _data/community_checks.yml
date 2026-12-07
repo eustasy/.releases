@@ -19,7 +19,7 @@
   issue_template: fallback
   name: .normal
   pull_request_template: fallback
-  pushed_at: '2026-11-23T17:56:54+00:00'
+  pushed_at: '2026-12-01T02:30:39+00:00'
   readme: present
   security: fallback
   support: fallback
@@ -32,7 +32,7 @@
   issue_template: fallback
   name: .releases
   pull_request_template: fallback
-  pushed_at: '2026-11-29T20:57:58+00:00'
+  pushed_at: '2026-12-06T20:59:58+00:00'
   readme: missing
   security: fallback
   support: fallback
@@ -58,7 +58,7 @@
   issue_template: present
   name: .uptime
   pull_request_template: fallback
-  pushed_at: '2026-11-30T06:24:04+00:00'
+  pushed_at: '2026-12-07T06:25:48+00:00'
   readme: present
   security: fallback
   support: fallback
@@ -110,7 +110,7 @@
   issue_template: fallback
   name: Phoenix
   pull_request_template: fallback
-  pushed_at: '2026-11-29T14:21:34+00:00'
+  pushed_at: '2026-12-01T02:31:15+00:00'
   readme: present
   security: fallback
   support: fallback
@@ -123,7 +123,7 @@
   issue_template: fallback
   name: apple-silicon
   pull_request_template: fallback
-  pushed_at: '2026-11-26T23:11:19+00:00'
+  pushed_at: '2026-12-05T07:12:13+00:00'
   readme: missing
   security: fallback
   support: fallback
@@ -175,7 +175,7 @@
   issue_template: fallback
   name: eustasy.org
   pull_request_template: fallback
-  pushed_at: '2026-11-30T00:33:57+00:00'
+  pushed_at: '2026-12-07T03:40:16+00:00'
   readme: present
   security: fallback
   support: fallback
@@ -214,7 +214,7 @@
   issue_template: fallback
   name: puff-serverless
   pull_request_template: fallback
-  pushed_at: '2026-11-12T19:55:09+00:00'
+  pushed_at: '2026-12-01T04:07:10+00:00'
   readme: present
   security: fallback
   support: fallback
