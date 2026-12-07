@@ -189,6 +189,7 @@
     "mismatched": [],
     "extra": [
       "dependencies",
+      "docker",
       "github_actions",
       "php"
     ]
