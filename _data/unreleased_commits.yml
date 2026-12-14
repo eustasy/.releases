@@ -1834,7 +1834,7 @@
       \ it.\n\n[Compare v4.2beta5 with v4.1beta4](https://github.com/eustasy/Phoenix/compare/v4.1beta4...v4.2beta5)\n"
     href: https://github.com/eustasy/Phoenix/releases/tag/v4.2beta5
     release_date: '2026-06-14T11:08:26+00:00'
-    timeago: 5 months ago
+    timeago: 6 months ago
     title: Avenue (v4.2beta5)
     version: v4.2beta5
   - body: "- FEATURE: Add a tracker management API under `public/api/`, with one thin\
