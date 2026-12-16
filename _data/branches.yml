@@ -1,0 +1,410 @@
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-19T20:10:32+00:00'
+    message: Correct stale claims and a broken link in the guides (#1)
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: b937716649cbdcf13c43a21b39db2a9cb3d5f7ef
+    timeago: 3 weeks ago
+  default_branch: main
+  name: .deployment-guides
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-12T10:52:31+00:00'
+    message: Fix dead links in the community files. (#4)
+    name: main
+    protected: true
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: da84a5e5fb7e53b52cb2f7a59da46cb726fe1a78
+    timeago: 1 month ago
+  default_branch: main
+  name: .github
+- branches:
+  - ahead_by: null
+    author: dependabot[bot]
+    behind_by: null
+    is_default: true
+    last_commit: '2026-12-01T02:30:36+00:00'
+    message: Bump the gha-patching group across 15 directories with 2 updates (#99)
+    name: main
+    protected: true
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 0c97fc06cb84126581f7d6308b7982adbecb731b
+    timeago: 2 weeks ago
+  default_branch: main
+  name: .normal
+- branches:
+  - ahead_by: null
+    author: actions
+    behind_by: null
+    is_default: true
+    last_commit: '2026-12-16T06:11:52+00:00'
+    message: 'Update: Workflows'
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: c52fdfb54f46a80bbd3d77656154e6f0a01adb01
+    timeago: 13 hours ago
+  default_branch: main
+  name: .releases
+- branches:
+  - ahead_by: null
+    author: dependabot[bot]
+    behind_by: null
+    is_default: true
+    last_commit: '2026-12-08T09:52:56+00:00'
+    message: Bump prettier from 3.10.1 to 3.10.2 in the npm-patching group (#16)
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 1569a7f4abbdcfa4a1910876d3584d84267b80e9
+    timeago: 1 week ago
+  default_branch: main
+  name: .ui
+- branches:
+  - ahead_by: null
+    author: Upptime Bot
+    behind_by: null
+    is_default: true
+    last_commit: '2026-12-16T11:05:46+00:00'
+    message: ':bento: Update graphs [skip ci]'
+    name: master
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: e5ffe4ebb414caf5d5b8c18e1604ef2b65e4fe29
+    timeago: 8 hours ago
+  - ahead_by: null
+    author: Upptime Bot
+    behind_by: null
+    is_default: false
+    last_commit: '2026-11-22T01:55:42+00:00'
+    message: 'deploy: 35f017c985d539d737cb6d22d7777ad444794c27'
+    name: gh-pages
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 51420a20ce35b8abcf43ed063fc2c38a22d9fbaa
+    timeago: 3 weeks ago
+  - ahead_by: 0
+    author: Lewis Goddard
+    behind_by: 623
+    is_default: false
+    last_commit: '2026-11-22T01:53:10+00:00'
+    message: Replace Upptime sample text on the status page
+    name: maintenance-2026-11
+    protected: false
+    pull_number: 7
+    pull_state: merged
+    pull_url: https://github.com/eustasy/.uptime/pull/7
+    sha: 8f2abfdde0a0bfddf18b7a4a4a6c560c040bf851
+    timeago: 3 weeks ago
+  default_branch: master
+  name: .uptime
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-22T01:53:58+00:00'
+    message: Install .Normal 5.1 and correct stale labels and comments (#42)
+    name: main
+    protected: true
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: b2f78e827300ae23b272e3d2de0e633ca4ecc0c4
+    timeago: 3 weeks ago
+  default_branch: main
+  name: Bubbly
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-12T11:34:17+00:00'
+    message: 2.1.3
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 9a7db1afea596590782cbd380c36c20c525ea41e
+    timeago: 1 month ago
+  default_branch: main
+  name: Colors.css
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-22T01:53:28+00:00'
+    message: Reject malformed signatures cleanly, .Normal 5.1, Python 3.15, and README
+      fixes (#12)
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 283469d856da1bedb154a95c07db8adb725383e3
+    timeago: 3 weeks ago
+  - ahead_by: 0
+    author: Copilot
+    behind_by: 43
+    is_default: false
+    last_commit: '2026-04-20T23:50:03+00:00'
+    message: Move machine ID dependencies to module scope and tighten platform fallback
+      exception handling (#6)
+    name: copilot/scan-codebase-for-import-issues
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 0f559aab35263c30ddb333db2db7fd69098f5166
+    timeago: 7 months ago
+  default_branch: main
+  name: Locksmith
+- branches:
+  - ahead_by: null
+    author: dependabot[bot]
+    behind_by: null
+    is_default: true
+    last_commit: '2026-12-01T02:31:12+00:00'
+    message: Bump qltysh/qlty-action/coverage (#98)
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 28d7db1eb93ecbc18bd93a835e718e1d50373638
+    timeago: 2 weeks ago
+  - ahead_by: 26
+    author: Lewis Goddard
+    behind_by: 579
+    is_default: false
+    last_commit: '2026-07-15T11:06:45+00:00'
+    message: v3.2.2
+    name: 3.x
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: f7bbb3d5e97a2c8e8af3710d40af01f723045f85
+    timeago: 5 months ago
+  - ahead_by: 1
+    author: Lewis Goddard
+    behind_by: 2
+    is_default: false
+    last_commit: '2026-11-29T14:21:27+00:00'
+    message: 'Feature: Trusted IPs can add torrents on announce to a closed tracker'
+    name: feature/trusted-ips
+    protected: false
+    pull_number: 97
+    pull_state: open
+    pull_url: https://github.com/eustasy/Phoenix/pull/97
+    sha: 380a37899a3f3476c989b750c2d3e9e56fef7c61
+    timeago: 2 weeks ago
+  default_branch: main
+  name: Phoenix
+- branches:
+  - ahead_by: null
+    author: dependabot[bot]
+    behind_by: null
+    is_default: true
+    last_commit: '2026-12-10T20:24:08+00:00'
+    message: Bump js-yaml from 4.3.2 to 4.3.3 (#62)
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 6a70df804bd2ff8ec8217ecf289f3f576f4396b6
+    timeago: 5 days ago
+  - ahead_by: 3
+    author: Lewis Goddard
+    behind_by: 11
+    is_default: false
+    last_commit: '2026-12-05T07:09:14+00:00'
+    message: Improve ease of crawl, render server-side
+    name: maintenance-2026-11
+    protected: false
+    pull_number: 59
+    pull_state: closed
+    pull_url: https://github.com/eustasy/apple-silicon/pull/59
+    sha: 07cfb49dad5e38b5627fd6de06656036c585be91
+    timeago: 1 week ago
+  default_branch: main
+  name: apple-silicon
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-12T11:14:56+00:00'
+    message: Strict code comparison and Base32 validation (#28)
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: cecef86d5fdd976a66ee0482872fc23fc04f9f2d
+    timeago: 1 month ago
+  default_branch: main
+  name: authenticatron
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-12T11:30:07+00:00'
+    message: '1.33'
+    name: main
+    protected: true
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 228ec31b3c538ab043043f5c018f7a88f16341ea
+    timeago: 1 month ago
+  default_branch: main
+  name: browning
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-22T02:00:34+00:00'
+    message: Correct app metadata and document the unlock trust model (#1)
+    name: vala
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 99ee968aac27ac6e0a7966fc4d92efe49ee3521f
+    timeago: 3 weeks ago
+  - ahead_by: 0
+    author: Lewis Goddard
+    behind_by: 9
+    is_default: false
+    last_commit: '2022-08-27T20:04:50+00:00'
+    message: Update LICENSE.md
+    name: main
+    protected: true
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 133015ed4d6f59f4fe561eab54e5cddc84a2842d
+    timeago: 4 years ago
+  default_branch: vala
+  name: elementary-bluetooth-proximity-locker
+- branches:
+  - ahead_by: null
+    author: github-actions[bot]
+    behind_by: null
+    is_default: true
+    last_commit: '2026-12-16T19:01:48+00:00'
+    message: 'chore(data): refresh discussions snapshot'
+    name: cf-pages
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: ee80b63a38bd6efbfe6026764efd653c55dd32ec
+    timeago: 17 minutes ago
+  default_branch: cf-pages
+  name: eustasy.org
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-24T01:41:09+00:00'
+    message: Add Ubuntu 26.10 Stonking Stingray (#10)
+    name: gh-pages
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 7b4049638934ba7bc623595c1c5b709089b5da4b
+    timeago: 3 weeks ago
+  default_branch: gh-pages
+  name: howtoubuntu.org
+- branches:
+  - ahead_by: null
+    author: Lewis Goddard
+    behind_by: null
+    is_default: true
+    last_commit: '2026-11-12T10:50:52+00:00'
+    message: 2.6.6
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: c48e37c00260a20898f5ac106544f2109c8cbbcd
+    timeago: 1 month ago
+  default_branch: main
+  name: jQuery.leanModal2
+- branches:
+  - ahead_by: null
+    author: github-actions[bot]
+    behind_by: null
+    is_default: true
+    last_commit: '2026-12-16T15:37:23+00:00'
+    message: 'chore(cpu): refresh prices and scores'
+    name: main
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 03f498e65f38f552098cbc2a7ebcbbe39e178472
+    timeago: 3 hours ago
+  default_branch: main
+  name: magazine
+- branches:
+  - ahead_by: null
+    author: dependabot[bot]
+    behind_by: null
+    is_default: true
+    last_commit: '2026-12-01T04:07:08+00:00'
+    message: Bump @babel/parser from 7.29.11 to 7.29.15 (#153)
+    name: cf-pages
+    protected: false
+    pull_number: null
+    pull_state: null
+    pull_url: null
+    sha: 1de65278eb7aba3cf8a5df046d2abd5a0241da3e
+    timeago: 2 weeks ago
+  - ahead_by: 4
+    author: Lewis Goddard
+    behind_by: 4
+    is_default: false
+    last_commit: '2026-11-12T19:55:03+00:00'
+    message: Describe current behaviour in comments and docs.
+    name: maintenance-2026-11
+    protected: false
+    pull_number: 149
+    pull_state: open
+    pull_url: https://github.com/eustasy/puff-serverless/pull/149
+    sha: fa30c3d22dafc4d60b2f8b9e82de13b8c004ec9d
+    timeago: 1 month ago
+  default_branch: cf-pages
+  name: puff-serverless

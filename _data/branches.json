@@ -1,0 +1,521 @@
+[
+  {
+    "name": ".deployment-guides",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "b937716649cbdcf13c43a21b39db2a9cb3d5f7ef",
+        "author": "Lewis Goddard",
+        "message": "Correct stale claims and a broken link in the guides (#1)",
+        "last_commit": "2026-11-19T20:10:32+00:00",
+        "timeago": "3 weeks ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": ".github",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": true,
+        "sha": "da84a5e5fb7e53b52cb2f7a59da46cb726fe1a78",
+        "author": "Lewis Goddard",
+        "message": "Fix dead links in the community files. (#4)",
+        "last_commit": "2026-11-12T10:52:31+00:00",
+        "timeago": "1 month ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": ".normal",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": true,
+        "sha": "0c97fc06cb84126581f7d6308b7982adbecb731b",
+        "author": "dependabot[bot]",
+        "message": "Bump the gha-patching group across 15 directories with 2 updates (#99)",
+        "last_commit": "2026-12-01T02:30:36+00:00",
+        "timeago": "2 weeks ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": ".releases",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "c52fdfb54f46a80bbd3d77656154e6f0a01adb01",
+        "author": "actions",
+        "message": "Update: Workflows",
+        "last_commit": "2026-12-16T06:11:52+00:00",
+        "timeago": "13 hours ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": ".ui",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "1569a7f4abbdcfa4a1910876d3584d84267b80e9",
+        "author": "dependabot[bot]",
+        "message": "Bump prettier from 3.10.1 to 3.10.2 in the npm-patching group (#16)",
+        "last_commit": "2026-12-08T09:52:56+00:00",
+        "timeago": "1 week ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": ".uptime",
+    "default_branch": "master",
+    "branches": [
+      {
+        "name": "master",
+        "is_default": true,
+        "protected": false,
+        "sha": "e5ffe4ebb414caf5d5b8c18e1604ef2b65e4fe29",
+        "author": "Upptime Bot",
+        "message": ":bento: Update graphs [skip ci]",
+        "last_commit": "2026-12-16T11:05:46+00:00",
+        "timeago": "8 hours ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      },
+      {
+        "name": "gh-pages",
+        "is_default": false,
+        "protected": false,
+        "sha": "51420a20ce35b8abcf43ed063fc2c38a22d9fbaa",
+        "author": "Upptime Bot",
+        "message": "deploy: 35f017c985d539d737cb6d22d7777ad444794c27",
+        "last_commit": "2026-11-22T01:55:42+00:00",
+        "timeago": "3 weeks ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      },
+      {
+        "name": "maintenance-2026-11",
+        "is_default": false,
+        "protected": false,
+        "sha": "8f2abfdde0a0bfddf18b7a4a4a6c560c040bf851",
+        "author": "Lewis Goddard",
+        "message": "Replace Upptime sample text on the status page",
+        "last_commit": "2026-11-22T01:53:10+00:00",
+        "timeago": "3 weeks ago",
+        "ahead_by": 0,
+        "behind_by": 623,
+        "pull_number": 7,
+        "pull_url": "https://github.com/eustasy/.uptime/pull/7",
+        "pull_state": "merged"
+      }
+    ]
+  },
+  {
+    "name": "Bubbly",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": true,
+        "sha": "b2f78e827300ae23b272e3d2de0e633ca4ecc0c4",
+        "author": "Lewis Goddard",
+        "message": "Install .Normal 5.1 and correct stale labels and comments (#42)",
+        "last_commit": "2026-11-22T01:53:58+00:00",
+        "timeago": "3 weeks ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "Colors.css",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "9a7db1afea596590782cbd380c36c20c525ea41e",
+        "author": "Lewis Goddard",
+        "message": "2.1.3",
+        "last_commit": "2026-11-12T11:34:17+00:00",
+        "timeago": "1 month ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "Locksmith",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "283469d856da1bedb154a95c07db8adb725383e3",
+        "author": "Lewis Goddard",
+        "message": "Reject malformed signatures cleanly, .Normal 5.1, Python 3.15, and README fixes (#12)",
+        "last_commit": "2026-11-22T01:53:28+00:00",
+        "timeago": "3 weeks ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      },
+      {
+        "name": "copilot/scan-codebase-for-import-issues",
+        "is_default": false,
+        "protected": false,
+        "sha": "0f559aab35263c30ddb333db2db7fd69098f5166",
+        "author": "Copilot",
+        "message": "Move machine ID dependencies to module scope and tighten platform fallback exception handling (#6)",
+        "last_commit": "2026-04-20T23:50:03+00:00",
+        "timeago": "7 months ago",
+        "ahead_by": 0,
+        "behind_by": 43,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "Phoenix",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "28d7db1eb93ecbc18bd93a835e718e1d50373638",
+        "author": "dependabot[bot]",
+        "message": "Bump qltysh/qlty-action/coverage (#98)",
+        "last_commit": "2026-12-01T02:31:12+00:00",
+        "timeago": "2 weeks ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      },
+      {
+        "name": "3.x",
+        "is_default": false,
+        "protected": false,
+        "sha": "f7bbb3d5e97a2c8e8af3710d40af01f723045f85",
+        "author": "Lewis Goddard",
+        "message": "v3.2.2",
+        "last_commit": "2026-07-15T11:06:45+00:00",
+        "timeago": "5 months ago",
+        "ahead_by": 26,
+        "behind_by": 579,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      },
+      {
+        "name": "feature/trusted-ips",
+        "is_default": false,
+        "protected": false,
+        "sha": "380a37899a3f3476c989b750c2d3e9e56fef7c61",
+        "author": "Lewis Goddard",
+        "message": "Feature: Trusted IPs can add torrents on announce to a closed tracker",
+        "last_commit": "2026-11-29T14:21:27+00:00",
+        "timeago": "2 weeks ago",
+        "ahead_by": 1,
+        "behind_by": 2,
+        "pull_number": 97,
+        "pull_url": "https://github.com/eustasy/Phoenix/pull/97",
+        "pull_state": "open"
+      }
+    ]
+  },
+  {
+    "name": "apple-silicon",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "6a70df804bd2ff8ec8217ecf289f3f576f4396b6",
+        "author": "dependabot[bot]",
+        "message": "Bump js-yaml from 4.3.2 to 4.3.3 (#62)",
+        "last_commit": "2026-12-10T20:24:08+00:00",
+        "timeago": "5 days ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      },
+      {
+        "name": "maintenance-2026-11",
+        "is_default": false,
+        "protected": false,
+        "sha": "07cfb49dad5e38b5627fd6de06656036c585be91",
+        "author": "Lewis Goddard",
+        "message": "Improve ease of crawl, render server-side",
+        "last_commit": "2026-12-05T07:09:14+00:00",
+        "timeago": "1 week ago",
+        "ahead_by": 3,
+        "behind_by": 11,
+        "pull_number": 59,
+        "pull_url": "https://github.com/eustasy/apple-silicon/pull/59",
+        "pull_state": "closed"
+      }
+    ]
+  },
+  {
+    "name": "authenticatron",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "cecef86d5fdd976a66ee0482872fc23fc04f9f2d",
+        "author": "Lewis Goddard",
+        "message": "Strict code comparison and Base32 validation (#28)",
+        "last_commit": "2026-11-12T11:14:56+00:00",
+        "timeago": "1 month ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "browning",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": true,
+        "sha": "228ec31b3c538ab043043f5c018f7a88f16341ea",
+        "author": "Lewis Goddard",
+        "message": "1.33",
+        "last_commit": "2026-11-12T11:30:07+00:00",
+        "timeago": "1 month ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "elementary-bluetooth-proximity-locker",
+    "default_branch": "vala",
+    "branches": [
+      {
+        "name": "vala",
+        "is_default": true,
+        "protected": false,
+        "sha": "99ee968aac27ac6e0a7966fc4d92efe49ee3521f",
+        "author": "Lewis Goddard",
+        "message": "Correct app metadata and document the unlock trust model (#1)",
+        "last_commit": "2026-11-22T02:00:34+00:00",
+        "timeago": "3 weeks ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      },
+      {
+        "name": "main",
+        "is_default": false,
+        "protected": true,
+        "sha": "133015ed4d6f59f4fe561eab54e5cddc84a2842d",
+        "author": "Lewis Goddard",
+        "message": "Update LICENSE.md",
+        "last_commit": "2022-08-27T20:04:50+00:00",
+        "timeago": "4 years ago",
+        "ahead_by": 0,
+        "behind_by": 9,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "eustasy.org",
+    "default_branch": "cf-pages",
+    "branches": [
+      {
+        "name": "cf-pages",
+        "is_default": true,
+        "protected": false,
+        "sha": "ee80b63a38bd6efbfe6026764efd653c55dd32ec",
+        "author": "github-actions[bot]",
+        "message": "chore(data): refresh discussions snapshot",
+        "last_commit": "2026-12-16T19:01:48+00:00",
+        "timeago": "17 minutes ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "howtoubuntu.org",
+    "default_branch": "gh-pages",
+    "branches": [
+      {
+        "name": "gh-pages",
+        "is_default": true,
+        "protected": false,
+        "sha": "7b4049638934ba7bc623595c1c5b709089b5da4b",
+        "author": "Lewis Goddard",
+        "message": "Add Ubuntu 26.10 Stonking Stingray (#10)",
+        "last_commit": "2026-11-24T01:41:09+00:00",
+        "timeago": "3 weeks ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "jQuery.leanModal2",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "c48e37c00260a20898f5ac106544f2109c8cbbcd",
+        "author": "Lewis Goddard",
+        "message": "2.6.6",
+        "last_commit": "2026-11-12T10:50:52+00:00",
+        "timeago": "1 month ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "magazine",
+    "default_branch": "main",
+    "branches": [
+      {
+        "name": "main",
+        "is_default": true,
+        "protected": false,
+        "sha": "03f498e65f38f552098cbc2a7ebcbbe39e178472",
+        "author": "github-actions[bot]",
+        "message": "chore(cpu): refresh prices and scores",
+        "last_commit": "2026-12-16T15:37:23+00:00",
+        "timeago": "3 hours ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      }
+    ]
+  },
+  {
+    "name": "puff-serverless",
+    "default_branch": "cf-pages",
+    "branches": [
+      {
+        "name": "cf-pages",
+        "is_default": true,
+        "protected": false,
+        "sha": "1de65278eb7aba3cf8a5df046d2abd5a0241da3e",
+        "author": "dependabot[bot]",
+        "message": "Bump @babel/parser from 7.29.11 to 7.29.15 (#153)",
+        "last_commit": "2026-12-01T04:07:08+00:00",
+        "timeago": "2 weeks ago",
+        "ahead_by": null,
+        "behind_by": null,
+        "pull_number": null,
+        "pull_url": null,
+        "pull_state": null
+      },
+      {
+        "name": "maintenance-2026-11",
+        "is_default": false,
+        "protected": false,
+        "sha": "fa30c3d22dafc4d60b2f8b9e82de13b8c004ec9d",
+        "author": "Lewis Goddard",
+        "message": "Describe current behaviour in comments and docs.",
+        "last_commit": "2026-11-12T19:55:03+00:00",
+        "timeago": "1 month ago",
+        "ahead_by": 4,
+        "behind_by": 4,
+        "pull_number": 149,
+        "pull_url": "https://github.com/eustasy/puff-serverless/pull/149",
+        "pull_state": "open"
+      }
+    ]
+  }
+]
