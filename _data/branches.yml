@@ -35,15 +35,15 @@
     author: Lewis Goddard
     behind_by: null
     is_default: true
-    last_commit: '2026-12-16T19:53:39+00:00'
-    message: Add branches with matched PRs
+    last_commit: '2026-12-16T20:09:49+00:00'
+    message: Split info into columns
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: d7661dc9394c5bae00164f8d2f4f7500d6b2a4ac
-    timeago: 20 seconds ago
+    sha: 536a2a5c8dda2e21027f96112256041478e83541
+    timeago: 3 minutes ago
   default_branch: main
   name: .releases
 - branches:
@@ -75,7 +75,7 @@
     pull_state: null
     pull_url: null
     sha: e5ffe4ebb414caf5d5b8c18e1604ef2b65e4fe29
-    timeago: 8 hours ago
+    timeago: 9 hours ago
   - ahead_by: null
     author: Upptime Bot
     behind_by: null
@@ -151,20 +151,6 @@
     pull_url: null
     sha: 283469d856da1bedb154a95c07db8adb725383e3
     timeago: 3 weeks ago
-  - ahead_by: 0
-    author: Copilot
-    behind_by: 43
-    is_default: false
-    last_commit: '2026-04-20T23:50:03+00:00'
-    message: Move machine ID dependencies to module scope and tighten platform fallback
-      exception handling (#6)
-    name: copilot/scan-codebase-for-import-issues
-    protected: false
-    pull_number: null
-    pull_state: null
-    pull_url: null
-    sha: 0f559aab35263c30ddb333db2db7fd69098f5166
-    timeago: 7 months ago
   default_branch: main
   name: Locksmith
 - branches:
@@ -223,19 +209,6 @@
     pull_url: null
     sha: 6a70df804bd2ff8ec8217ecf289f3f576f4396b6
     timeago: 5 days ago
-  - ahead_by: 3
-    author: Lewis Goddard
-    behind_by: 11
-    is_default: false
-    last_commit: '2026-12-05T07:09:14+00:00'
-    message: Improve ease of crawl, render server-side
-    name: maintenance-2026-11
-    protected: false
-    pull_number: 59
-    pull_state: closed
-    pull_url: https://github.com/eustasy/apple-silicon/pull/59
-    sha: 07cfb49dad5e38b5627fd6de06656036c585be91
-    timeago: 1 week ago
   default_branch: main
   name: apple-silicon
 - branches:
@@ -278,25 +251,12 @@
     last_commit: '2026-11-22T02:00:34+00:00'
     message: Correct app metadata and document the unlock trust model (#1)
     name: vala
-    protected: false
+    protected: true
     pull_number: null
     pull_state: null
     pull_url: null
     sha: 99ee968aac27ac6e0a7966fc4d92efe49ee3521f
     timeago: 3 weeks ago
-  - ahead_by: 0
-    author: Lewis Goddard
-    behind_by: 9
-    is_default: false
-    last_commit: '2022-08-27T20:04:50+00:00'
-    message: Update LICENSE.md
-    name: main
-    protected: true
-    pull_number: null
-    pull_state: null
-    pull_url: null
-    sha: 133015ed4d6f59f4fe561eab54e5cddc84a2842d
-    timeago: 4 years ago
   default_branch: vala
   name: elementary-bluetooth-proximity-locker
 - branches:
@@ -312,7 +272,7 @@
     pull_state: null
     pull_url: null
     sha: ee80b63a38bd6efbfe6026764efd653c55dd32ec
-    timeago: 52 minutes ago
+    timeago: 1 hour ago
   default_branch: cf-pages
   name: eustasy.org
 - branches:

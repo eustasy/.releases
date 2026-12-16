@@ -49,11 +49,11 @@
         "name": "main",
         "is_default": true,
         "protected": false,
-        "sha": "d7661dc9394c5bae00164f8d2f4f7500d6b2a4ac",
+        "sha": "536a2a5c8dda2e21027f96112256041478e83541",
         "author": "Lewis Goddard",
-        "message": "Add branches with matched PRs",
-        "last_commit": "2026-12-16T19:53:39+00:00",
-        "timeago": "20 seconds ago",
+        "message": "Split info into columns",
+        "last_commit": "2026-12-16T20:09:49+00:00",
+        "timeago": "3 minutes ago",
         "ahead_by": null,
         "behind_by": null,
         "pull_number": null,
@@ -95,7 +95,7 @@
         "author": "Upptime Bot",
         "message": ":bento: Update graphs [skip ci]",
         "last_commit": "2026-12-16T11:05:46+00:00",
-        "timeago": "8 hours ago",
+        "timeago": "9 hours ago",
         "ahead_by": null,
         "behind_by": null,
         "pull_number": null,
@@ -194,21 +194,6 @@
         "pull_number": null,
         "pull_url": null,
         "pull_state": null
-      },
-      {
-        "name": "copilot/scan-codebase-for-import-issues",
-        "is_default": false,
-        "protected": false,
-        "sha": "0f559aab35263c30ddb333db2db7fd69098f5166",
-        "author": "Copilot",
-        "message": "Move machine ID dependencies to module scope and tighten platform fallback exception handling (#6)",
-        "last_commit": "2026-04-20T23:50:03+00:00",
-        "timeago": "7 months ago",
-        "ahead_by": 0,
-        "behind_by": 43,
-        "pull_number": null,
-        "pull_url": null,
-        "pull_state": null
       }
     ]
   },
@@ -281,21 +266,6 @@
         "pull_number": null,
         "pull_url": null,
         "pull_state": null
-      },
-      {
-        "name": "maintenance-2026-11",
-        "is_default": false,
-        "protected": false,
-        "sha": "07cfb49dad5e38b5627fd6de06656036c585be91",
-        "author": "Lewis Goddard",
-        "message": "Improve ease of crawl, render server-side",
-        "last_commit": "2026-12-05T07:09:14+00:00",
-        "timeago": "1 week ago",
-        "ahead_by": 3,
-        "behind_by": 11,
-        "pull_number": 59,
-        "pull_url": "https://github.com/eustasy/apple-silicon/pull/59",
-        "pull_state": "closed"
       }
     ]
   },
@@ -348,7 +318,7 @@
       {
         "name": "vala",
         "is_default": true,
-        "protected": false,
+        "protected": true,
         "sha": "99ee968aac27ac6e0a7966fc4d92efe49ee3521f",
         "author": "Lewis Goddard",
         "message": "Correct app metadata and document the unlock trust model (#1)",
@@ -356,21 +326,6 @@
         "timeago": "3 weeks ago",
         "ahead_by": null,
         "behind_by": null,
-        "pull_number": null,
-        "pull_url": null,
-        "pull_state": null
-      },
-      {
-        "name": "main",
-        "is_default": false,
-        "protected": true,
-        "sha": "133015ed4d6f59f4fe561eab54e5cddc84a2842d",
-        "author": "Lewis Goddard",
-        "message": "Update LICENSE.md",
-        "last_commit": "2022-08-27T20:04:50+00:00",
-        "timeago": "4 years ago",
-        "ahead_by": 0,
-        "behind_by": 9,
         "pull_number": null,
         "pull_url": null,
         "pull_state": null
@@ -389,7 +344,7 @@
         "author": "github-actions[bot]",
         "message": "chore(data): refresh discussions snapshot",
         "last_commit": "2026-12-16T19:01:48+00:00",
-        "timeago": "52 minutes ago",
+        "timeago": "1 hour ago",
         "ahead_by": null,
         "behind_by": null,
         "pull_number": null,
