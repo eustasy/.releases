@@ -159,6 +159,12 @@ a:hover {
 
 /* Grouped tables print the repo name on every row so it survives sorting,
    but hide the repeats while the table is still in its original order. */
-table.sortable:not(:has(th.dir-d, th.dir-u)) tr.repeat .name {
+table.sortable:not(:has(th.dir-d, th.dir-u)) tr.repeat td:first-child .name {
   visibility: hidden;
+}
+
+/* Pages with `wide: true` in their front matter let the content column use
+   the full viewport width instead of the theme's fixed maximum. */
+body.wide .wrapper {
+  max-width: none;
 }
