@@ -26,9 +26,12 @@ description: Which branches exist in each repository, and how far has each drift
   <thead>
     <th>Repository</th>
     <th>Branch</th>
+    <th>Ahead</th>
+    <th>Behind</th>
     <th>Protected</th>
     <th>Pull Request</th>
     <th>Last Commit</th>
+    <th>Author</th>
   </thead>
   <tbody>
   {% for repo in site.data.branches %}
@@ -38,20 +41,22 @@ description: Which branches exist in each repository, and how far has each drift
       {% for b in repo.branches %}
       <tr id="{{ repo.name }}-{{ b.name | slugify }}"{% unless forloop.first %} class="repeat"{% endunless %}>
         <td data-sort="{{ repo.name }}">
-          <a href="{{ repo_href }}/branches" class="name">{{ repo.name }}</a>
+          <a href="{{ repo_href }}/branches/all" class="name">{{ repo.name }}</a>
         </td>
         <td data-sort="{{ b.name }}">
           <a href="{{ repo_href }}/tree/{{ b.name }}" class="branch{% unless b.is_default %}{% if b.ahead_by == 0 %} warn{% else %} static{% endif %}{% endunless %}">{{ b.name }}</a>
+        </td>
+        <td data-sort="{% if b.is_default %}-1{% else %}{{ b.ahead_by }}{% endif %}">
           {% unless b.is_default %}
-            {% if b.ahead_by and b.ahead_by > 0 %}
-              <span class="status"><a href="{{ repo_href }}/compare/{{ repo.default_branch }}...{{ b.name }}">{{ b.ahead_by }} ahead</a></span>
-            {% elsif b.ahead_by == nil %}
+            {% if b.ahead_by == nil %}
               <span class="status">unrelated history</span>
-            {% endif %}
-            {% if b.behind_by and b.behind_by > 0 %}
-              <span class="status">{{ b.behind_by }} behind</span>
+            {% else %}
+              <a href="{{ repo_href }}/compare/{{ repo.default_branch }}...{{ b.name }}">{{ b.ahead_by }}</a>
             {% endif %}
           {% endunless %}
+        </td>
+        <td data-sort="{% if b.is_default %}-1{% else %}{{ b.behind_by }}{% endif %}">
+          {% unless b.is_default %}{{ b.behind_by }}{% endunless %}
         </td>
         <td data-sort="{{ b.protected }}">
           {% if b.protected %}<span class="status good">protected</span>{% endif %}
@@ -71,8 +76,8 @@ description: Which branches exist in each repository, and how far has each drift
         </td>
         <td data-sort="{{ b.last_commit }}">
           <a href="{{ repo_href }}/commit/{{ b.sha }}"><time datetime="{{ b.last_commit }}" title="{{ b.last_commit }}">{{ b.timeago }}</time></a>
-          {% if b.author %}<sub class="human-readable-subtitle">{{ b.author | escape }}</sub>{% endif %}
         </td>
+        <td data-sort="{{ b.author | escape }}">{{ b.author | escape }}</td>
       </tr>
       {% endfor %}
     {% else %}
@@ -81,6 +86,9 @@ description: Which branches exist in each repository, and how far has each drift
           <a href="{{ repo_href }}" class="name">{{ repo.name }}</a>
         </td>
         <td data-sort=""><span class="status">No branches</span></td>
+        <td data-sort=""></td>
+        <td data-sort=""></td>
+        <td data-sort=""></td>
         <td data-sort=""></td>
         <td data-sort=""></td>
         <td data-sort=""></td>
