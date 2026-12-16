@@ -1,26 +1,5 @@
 [
   {
-    "name": ".deployment-guides",
-    "default_branch": "main",
-    "branches": [
-      {
-        "name": "main",
-        "is_default": true,
-        "protected": false,
-        "sha": "b937716649cbdcf13c43a21b39db2a9cb3d5f7ef",
-        "author": "Lewis Goddard",
-        "message": "Correct stale claims and a broken link in the guides (#1)",
-        "last_commit": "2026-11-19T20:10:32+00:00",
-        "timeago": "3 weeks ago",
-        "ahead_by": null,
-        "behind_by": null,
-        "pull_number": null,
-        "pull_url": null,
-        "pull_state": null
-      }
-    ]
-  },
-  {
     "name": ".github",
     "default_branch": "main",
     "branches": [
@@ -70,11 +49,11 @@
         "name": "main",
         "is_default": true,
         "protected": false,
-        "sha": "c52fdfb54f46a80bbd3d77656154e6f0a01adb01",
-        "author": "actions",
-        "message": "Update: Workflows",
-        "last_commit": "2026-12-16T06:11:52+00:00",
-        "timeago": "13 hours ago",
+        "sha": "d7661dc9394c5bae00164f8d2f4f7500d6b2a4ac",
+        "author": "Lewis Goddard",
+        "message": "Add branches with matched PRs",
+        "last_commit": "2026-12-16T19:53:39+00:00",
+        "timeago": "20 seconds ago",
         "ahead_by": null,
         "behind_by": null,
         "pull_number": null,
@@ -410,7 +389,7 @@
         "author": "github-actions[bot]",
         "message": "chore(data): refresh discussions snapshot",
         "last_commit": "2026-12-16T19:01:48+00:00",
-        "timeago": "17 minutes ago",
+        "timeago": "52 minutes ago",
         "ahead_by": null,
         "behind_by": null,
         "pull_number": null,
@@ -453,27 +432,6 @@
         "message": "2.6.6",
         "last_commit": "2026-11-12T10:50:52+00:00",
         "timeago": "1 month ago",
-        "ahead_by": null,
-        "behind_by": null,
-        "pull_number": null,
-        "pull_url": null,
-        "pull_state": null
-      }
-    ]
-  },
-  {
-    "name": "magazine",
-    "default_branch": "main",
-    "branches": [
-      {
-        "name": "main",
-        "is_default": true,
-        "protected": false,
-        "sha": "03f498e65f38f552098cbc2a7ebcbbe39e178472",
-        "author": "github-actions[bot]",
-        "message": "chore(cpu): refresh prices and scores",
-        "last_commit": "2026-12-16T15:37:23+00:00",
-        "timeago": "3 hours ago",
         "ahead_by": null,
         "behind_by": null,
         "pull_number": null,
