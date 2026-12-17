@@ -32,18 +32,18 @@
   name: .normal
 - branches:
   - ahead_by: null
-    author: Lewis Goddard
+    author: actions
     behind_by: null
     is_default: true
-    last_commit: '2026-12-16T20:09:49+00:00'
-    message: Split info into columns
+    last_commit: '2026-12-17T18:06:51+00:00'
+    message: 'Update: Workflows'
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 536a2a5c8dda2e21027f96112256041478e83541
-    timeago: 3 minutes ago
+    sha: 7c68725f0fa37d2b71afe7f69550d1f2411dff1d
+    timeago: 8 minutes ago
   default_branch: main
   name: .releases
 - branches:
@@ -67,15 +67,15 @@
     author: Upptime Bot
     behind_by: null
     is_default: true
-    last_commit: '2026-12-16T11:05:46+00:00'
+    last_commit: '2026-12-17T04:46:18+00:00'
     message: ':bento: Update graphs [skip ci]'
     name: master
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: e5ffe4ebb414caf5d5b8c18e1604ef2b65e4fe29
-    timeago: 9 hours ago
+    sha: 79e169c30a901e8861bfb5cd74480a84daf29743
+    timeago: 13 hours ago
   - ahead_by: null
     author: Upptime Bot
     behind_by: null
@@ -91,7 +91,7 @@
     timeago: 3 weeks ago
   - ahead_by: 0
     author: Lewis Goddard
-    behind_by: 623
+    behind_by: 647
     is_default: false
     last_commit: '2026-11-22T01:53:10+00:00'
     message: Replace Upptime sample text on the status page
@@ -208,7 +208,7 @@
     pull_state: null
     pull_url: null
     sha: 6a70df804bd2ff8ec8217ecf289f3f576f4396b6
-    timeago: 5 days ago
+    timeago: 6 days ago
   default_branch: main
   name: apple-silicon
 - branches:
@@ -264,14 +264,14 @@
     author: github-actions[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-16T19:01:48+00:00'
+    last_commit: '2026-12-17T16:45:20+00:00'
     message: 'chore(data): refresh discussions snapshot'
     name: cf-pages
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: ee80b63a38bd6efbfe6026764efd653c55dd32ec
+    sha: 8b3a9fa9be04c8b6b8edcbd67062d6c44c29ff9b
     timeago: 1 hour ago
   default_branch: cf-pages
   name: eustasy.org
