@@ -179,7 +179,7 @@
       \ and `.vscode/settings.json` updates, and consistent shell formatting."
     href: https://github.com/eustasy/.normal/releases/tag/4.0beta12
     release_date: '2026-09-18T09:58:09+00:00'
-    timeago: 2 months ago
+    timeago: 3 months ago
     title: Appletini (4.0beta12)
     version: 4.0beta12
   - body: "### Changes to what install.sh puts in downstream repos:\r\n- New typecheck\
@@ -1698,7 +1698,7 @@
       \ v4.3beta7 with v4.3beta6](https://github.com/eustasy/Phoenix/compare/v4.3beta6...v4.3beta7)\n"
     href: https://github.com/eustasy/Phoenix/releases/tag/v4.3beta7
     release_date: '2026-06-18T11:40:01+00:00'
-    timeago: 5 months ago
+    timeago: 6 months ago
     title: Avenue (v4.3beta7)
     version: v4.3beta7
   - body: "The 4.3 line is a top-to-bottom visual redesign of every HTML surface onto\
