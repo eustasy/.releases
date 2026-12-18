@@ -35,15 +35,15 @@
     author: actions
     behind_by: null
     is_default: true
-    last_commit: '2026-12-17T18:06:51+00:00'
+    last_commit: '2026-12-18T17:57:11+00:00'
     message: 'Update: Workflows'
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 7c68725f0fa37d2b71afe7f69550d1f2411dff1d
-    timeago: 8 minutes ago
+    sha: 72c99541543c197807ef7972e3051872be3c4234
+    timeago: 2 minutes ago
   default_branch: main
   name: .releases
 - branches:
@@ -67,14 +67,14 @@
     author: Upptime Bot
     behind_by: null
     is_default: true
-    last_commit: '2026-12-17T04:46:18+00:00'
+    last_commit: '2026-12-18T04:03:25+00:00'
     message: ':bento: Update graphs [skip ci]'
     name: master
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 79e169c30a901e8861bfb5cd74480a84daf29743
+    sha: 7f90ac3365ef6a90e7479c58260c12966eeb5070
     timeago: 13 hours ago
   - ahead_by: null
     author: Upptime Bot
@@ -91,7 +91,7 @@
     timeago: 3 weeks ago
   - ahead_by: 0
     author: Lewis Goddard
-    behind_by: 647
+    behind_by: 671
     is_default: false
     last_commit: '2026-11-22T01:53:10+00:00'
     message: Replace Upptime sample text on the status page
@@ -200,15 +200,15 @@
     author: dependabot[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-10T20:24:08+00:00'
-    message: Bump js-yaml from 4.3.2 to 4.3.3 (#62)
+    last_commit: '2026-12-17T23:58:16+00:00'
+    message: Bump linkify-it from 5.0.2 to 5.0.4 (#64)
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 6a70df804bd2ff8ec8217ecf289f3f576f4396b6
-    timeago: 6 days ago
+    sha: 49ce5e55b0d5a4cfa921f79228b29851a133bb30
+    timeago: 18 hours ago
   default_branch: main
   name: apple-silicon
 - branches:
@@ -264,14 +264,14 @@
     author: github-actions[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-17T16:45:20+00:00'
+    last_commit: '2026-12-18T16:24:16+00:00'
     message: 'chore(data): refresh discussions snapshot'
     name: cf-pages
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 8b3a9fa9be04c8b6b8edcbd67062d6c44c29ff9b
+    sha: 3f3c297113200fe4f21f461148e8329121ff0d48
     timeago: 1 hour ago
   default_branch: cf-pages
   name: eustasy.org
