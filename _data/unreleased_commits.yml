@@ -2607,7 +2607,7 @@
       \ error returns\r\n- Better composer support\r\n\r\n**Full Changelog**: https://github.com/eustasy/browning/compare/0.28.1...0.30"
     href: https://github.com/eustasy/browning/releases/tag/0.30
     release_date: '2026-04-20T20:18:18+00:00'
-    timeago: 7 months ago
+    timeago: 8 months ago
     title: Circle (0.30)
     version: '0.30'
   - body: "- Wrap all jQuery to fix broken async loading\r\n- Update License year\r\
