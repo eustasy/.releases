@@ -32,11 +32,11 @@
   issue_template: fallback
   name: .releases
   pull_request_template: fallback
-  pushed_at: '2026-12-14T04:03:24+00:00'
+  pushed_at: '2026-12-20T17:39:03+00:00'
   readme: missing
   security: fallback
   support: fallback
-  updated_at: '2026-11-12T13:01:55+00:00'
+  updated_at: '2026-12-16T20:53:47+00:00'
 - code_of_conduct: fallback
   contributing: fallback
   discussion_templates: missing
@@ -58,7 +58,7 @@
   issue_template: present
   name: .uptime
   pull_request_template: fallback
-  pushed_at: '2026-12-14T12:37:25+00:00'
+  pushed_at: '2026-12-21T04:07:12+00:00'
   readme: present
   security: fallback
   support: fallback
@@ -97,7 +97,7 @@
   issue_template: fallback
   name: Locksmith
   pull_request_template: fallback
-  pushed_at: '2026-11-22T01:53:30+00:00'
+  pushed_at: '2026-12-16T20:11:34+00:00'
   readme: present
   security: fallback
   support: fallback
@@ -123,7 +123,7 @@
   issue_template: fallback
   name: apple-silicon
   pull_request_template: fallback
-  pushed_at: '2026-12-10T20:24:10+00:00'
+  pushed_at: '2026-12-17T23:58:18+00:00'
   readme: missing
   security: fallback
   support: fallback
@@ -162,7 +162,7 @@
   issue_template: fallback
   name: elementary-bluetooth-proximity-locker
   pull_request_template: fallback
-  pushed_at: '2026-11-22T02:00:36+00:00'
+  pushed_at: '2026-12-16T19:59:55+00:00'
   readme: present
   security: fallback
   support: fallback
@@ -175,7 +175,7 @@
   issue_template: fallback
   name: eustasy.org
   pull_request_template: fallback
-  pushed_at: '2026-12-13T23:57:19+00:00'
+  pushed_at: '2026-12-20T23:44:21+00:00'
   readme: present
   security: fallback
   support: fallback
