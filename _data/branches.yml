@@ -28,6 +28,19 @@
     pull_url: null
     sha: 0c97fc06cb84126581f7d6308b7982adbecb731b
     timeago: 2 weeks ago
+  - ahead_by: 1
+    author: dependabot[bot]
+    behind_by: 0
+    is_default: false
+    last_commit: '2026-12-21T17:37:16+00:00'
+    message: Bump shivammathur/setup-php
+    name: dependabot/github_actions/php/setup/gha-patching-30f8f9a2ab
+    protected: false
+    pull_number: 100
+    pull_state: open
+    pull_url: https://github.com/eustasy/.normal/pull/100
+    sha: dad43becf98fbdfc06456c35b371b016eb64b83e
+    timeago: 3 hours ago
   default_branch: main
   name: .normal
 - branches:
@@ -35,15 +48,15 @@
     author: actions
     behind_by: null
     is_default: true
-    last_commit: '2026-12-20T17:33:40+00:00'
+    last_commit: '2026-12-21T21:21:09+00:00'
     message: 'Update: Workflows'
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 1583fd76c5800786ee1feb804227597275af71d2
-    timeago: 4 minutes ago
+    sha: b812ba14a0ba641c06e2f3f18d323bc09fc23041
+    timeago: 9 minutes ago
   default_branch: main
   name: .releases
 - branches:
@@ -60,6 +73,19 @@
     pull_url: null
     sha: 1569a7f4abbdcfa4a1910876d3584d84267b80e9
     timeago: 1 week ago
+  - ahead_by: 1
+    author: dependabot[bot]
+    behind_by: 0
+    is_default: false
+    last_commit: '2026-12-21T19:04:43+00:00'
+    message: Bump prettier from 3.10.2 to 3.10.3 in the npm-patching group
+    name: dependabot/npm_and_yarn/npm-patching-dbfda6bbea
+    protected: false
+    pull_number: 17
+    pull_state: open
+    pull_url: https://github.com/eustasy/.ui/pull/17
+    sha: a0d4a12faa99ea5b40c7b772e80f707f3272c18e
+    timeago: 2 hours ago
   default_branch: main
   name: .ui
 - branches:
@@ -67,15 +93,15 @@
     author: Upptime Bot
     behind_by: null
     is_default: true
-    last_commit: '2026-12-20T03:47:21+00:00'
+    last_commit: '2026-12-21T04:07:11+00:00'
     message: ':bento: Update graphs [skip ci]'
     name: master
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 606a7b4d0f627d2f65e7b67c2b189724654e369a
-    timeago: 13 hours ago
+    sha: 007aadd6dc156131ab4362e9122d7da5bea198e0
+    timeago: 17 hours ago
   - ahead_by: null
     author: Upptime Bot
     behind_by: null
@@ -91,7 +117,7 @@
     timeago: 4 weeks ago
   - ahead_by: 0
     author: Lewis Goddard
-    behind_by: 719
+    behind_by: 743
     is_default: false
     last_commit: '2026-11-22T01:53:10+00:00'
     message: Replace Upptime sample text on the status page
@@ -208,7 +234,7 @@
     pull_state: null
     pull_url: null
     sha: 49ce5e55b0d5a4cfa921f79228b29851a133bb30
-    timeago: 2 days ago
+    timeago: 3 days ago
   default_branch: main
   name: apple-silicon
 - branches:
@@ -264,15 +290,15 @@
     author: github-actions[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-20T11:40:45+00:00'
-    message: 'chore(data): refresh repos snapshot'
+    last_commit: '2026-12-21T14:50:51+00:00'
+    message: 'chore(data): refresh commits snapshot'
     name: cf-pages
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 74c142dc79ae1596a67561904af5a870f2fa409c
-    timeago: 5 hours ago
+    sha: f7799c0409a5164b2493bfc7b60bbf17ca236ab3
+    timeago: 6 hours ago
   default_branch: cf-pages
   name: eustasy.org
 - branches:
