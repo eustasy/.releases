@@ -27,7 +27,7 @@
     pull_state: null
     pull_url: null
     sha: 07a6adc7bb0aa56b45b9cf20e60835ca7c5845e1
-    timeago: 2 days ago
+    timeago: 3 days ago
   default_branch: main
   name: .normal
 - branches:
@@ -35,15 +35,15 @@
     author: actions
     behind_by: null
     is_default: true
-    last_commit: '2026-12-24T19:18:40+00:00'
+    last_commit: '2026-12-25T19:04:00+00:00'
     message: 'Update: Workflows'
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 26738f91e46a64a27cb6653145e2736243a0e58c
-    timeago: 8 minutes ago
+    sha: 047357913716baa4fafc0e94702edfe93dc80c72
+    timeago: 10 minutes ago
   default_branch: main
   name: .releases
 - branches:
@@ -59,7 +59,7 @@
     pull_state: null
     pull_url: null
     sha: 9715c7c633aeaecf17afe330a8b7e7c13ca796f3
-    timeago: 2 days ago
+    timeago: 3 days ago
   default_branch: main
   name: .ui
 - branches:
@@ -67,14 +67,14 @@
     author: Upptime Bot
     behind_by: null
     is_default: true
-    last_commit: '2026-12-24T04:59:42+00:00'
+    last_commit: '2026-12-25T04:47:00+00:00'
     message: ':bento: Update graphs [skip ci]'
     name: master
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 1f53f450d10a5651d9c02818316c438fefbf8330
+    sha: 51390ced210b32f5d145215a0128d2a85bebac6c
     timeago: 14 hours ago
   - ahead_by: null
     author: Upptime Bot
@@ -91,7 +91,7 @@
     timeago: 1 month ago
   - ahead_by: 0
     author: Lewis Goddard
-    behind_by: 815
+    behind_by: 839
     is_default: false
     last_commit: '2026-11-22T01:53:10+00:00'
     message: Replace Upptime sample text on the status page
@@ -200,28 +200,15 @@
     author: dependabot[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-17T23:58:16+00:00'
-    message: Bump linkify-it from 5.0.2 to 5.0.4 (#64)
+    last_commit: '2026-12-25T05:57:27+00:00'
+    message: Bump domutils and @11ty/eleventy (#65)
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 49ce5e55b0d5a4cfa921f79228b29851a133bb30
-    timeago: 6 days ago
-  - ahead_by: 1
-    author: dependabot[bot]
-    behind_by: 0
-    is_default: false
-    last_commit: '2026-12-24T12:52:01+00:00'
-    message: Bump domutils and @11ty/eleventy
-    name: dependabot/npm_and_yarn/multi-152042a311
-    protected: false
-    pull_number: 65
-    pull_state: open
-    pull_url: https://github.com/eustasy/apple-silicon/pull/65
-    sha: a6015cbe89b45af3829f6af6547616d673685190
-    timeago: 6 hours ago
+    sha: beceecec52286dea71f2de3eda9b32d5706acc7c
+    timeago: 13 hours ago
   default_branch: main
   name: apple-silicon
 - branches:
@@ -277,15 +264,15 @@
     author: github-actions[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-24T17:22:37+00:00'
+    last_commit: '2026-12-25T15:52:57+00:00'
     message: 'chore(data): refresh discussions snapshot'
     name: cf-pages
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: b5cf392f69ae75ecb5116422a46a6bb5e1fe785a
-    timeago: 2 hours ago
+    sha: 38d97dea83c4dc6e7492517e393a370bb9b4bc08
+    timeago: 3 hours ago
   default_branch: cf-pages
   name: eustasy.org
 - branches:
