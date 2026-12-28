@@ -16,7 +16,7 @@
   },
   {
     "name": ".normal",
-    "pushed_at": "2026-12-01T02:30:39+00:00",
+    "pushed_at": "2026-12-21T23:01:57+00:00",
     "updated_at": "2026-11-12T11:27:11+00:00",
     "code_of_conduct": "fallback",
     "contributing": "fallback",
@@ -31,7 +31,7 @@
   },
   {
     "name": ".releases",
-    "pushed_at": "2026-12-20T17:39:03+00:00",
+    "pushed_at": "2026-12-27T18:23:47+00:00",
     "updated_at": "2026-12-16T20:53:47+00:00",
     "code_of_conduct": "fallback",
     "contributing": "fallback",
@@ -46,7 +46,7 @@
   },
   {
     "name": ".ui",
-    "pushed_at": "2026-12-08T09:52:59+00:00",
+    "pushed_at": "2026-12-21T23:05:22+00:00",
     "updated_at": "2026-11-12T11:48:24+00:00",
     "code_of_conduct": "fallback",
     "contributing": "fallback",
@@ -61,7 +61,7 @@
   },
   {
     "name": ".uptime",
-    "pushed_at": "2026-12-21T04:07:12+00:00",
+    "pushed_at": "2026-12-28T04:55:57+00:00",
     "updated_at": "2026-11-12T06:54:02+00:00",
     "code_of_conduct": "fallback",
     "contributing": "fallback",
@@ -77,7 +77,7 @@
   {
     "name": "Bubbly",
     "pushed_at": "2026-11-22T01:54:00+00:00",
-    "updated_at": "2026-12-14T12:04:48+00:00",
+    "updated_at": "2026-12-27T00:44:09+00:00",
     "code_of_conduct": "fallback",
     "contributing": "present",
     "issue_template": "fallback",
@@ -136,7 +136,7 @@
   },
   {
     "name": "apple-silicon",
-    "pushed_at": "2026-12-17T23:58:18+00:00",
+    "pushed_at": "2026-12-25T05:57:29+00:00",
     "updated_at": "2026-11-06T09:54:55+00:00",
     "code_of_conduct": "fallback",
     "contributing": "fallback",
@@ -196,7 +196,7 @@
   },
   {
     "name": "eustasy.org",
-    "pushed_at": "2026-12-20T23:44:21+00:00",
+    "pushed_at": "2026-12-27T22:32:02+00:00",
     "updated_at": "2026-11-12T15:41:05+00:00",
     "code_of_conduct": "fallback",
     "contributing": "fallback",
