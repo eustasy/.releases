@@ -35,15 +35,15 @@
     author: actions
     behind_by: null
     is_default: true
-    last_commit: '2026-12-29T20:32:17+00:00'
+    last_commit: '2026-12-30T19:57:52+00:00'
     message: 'Update: Workflows'
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 57c86231d32de12c66a8146aa0aff68470fa24e0
-    timeago: 7 minutes ago
+    sha: 70c3da0886e03e7c6790c0f4945d1140d9d32fea
+    timeago: 8 minutes ago
   default_branch: main
   name: .releases
 - branches:
@@ -67,15 +67,15 @@
     author: Upptime Bot
     behind_by: null
     is_default: true
-    last_commit: '2026-12-29T06:00:59+00:00'
+    last_commit: '2026-12-30T05:04:58+00:00'
     message: ':bento: Update graphs [skip ci]'
     name: master
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 1b5f6385de1e12725959d0458c1c1090a0483a48
-    timeago: 14 hours ago
+    sha: 5b9de20d0c9a458a6e05e21a869b14166ed68964
+    timeago: 15 hours ago
   - ahead_by: null
     author: Upptime Bot
     behind_by: null
@@ -91,7 +91,7 @@
     timeago: 1 month ago
   - ahead_by: 0
     author: Lewis Goddard
-    behind_by: 935
+    behind_by: 959
     is_default: false
     last_commit: '2026-11-22T01:53:10+00:00'
     message: Replace Upptime sample text on the status page
@@ -192,7 +192,7 @@
     pull_state: open
     pull_url: https://github.com/eustasy/Phoenix/pull/97
     sha: 380a37899a3f3476c989b750c2d3e9e56fef7c61
-    timeago: 4 weeks ago
+    timeago: 1 month ago
   default_branch: main
   name: Phoenix
 - branches:
@@ -208,7 +208,7 @@
     pull_state: null
     pull_url: null
     sha: beceecec52286dea71f2de3eda9b32d5706acc7c
-    timeago: 4 days ago
+    timeago: 5 days ago
   default_branch: main
   name: apple-silicon
 - branches:
@@ -264,15 +264,15 @@
     author: github-actions[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-29T14:36:05+00:00'
-    message: 'chore(data): refresh repos snapshot'
+    last_commit: '2026-12-30T19:47:02+00:00'
+    message: 'chore(data): refresh discussions snapshot'
     name: cf-pages
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: bd224b3c2907af424d4b995eaee3d68722a2457a
-    timeago: 6 hours ago
+    sha: e185503b0ae66938fbae67b4944dca454b441531
+    timeago: 19 minutes ago
   default_branch: cf-pages
   name: eustasy.org
 - branches:
