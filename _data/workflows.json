@@ -18,7 +18,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-26T04:03:06+00:00",
-        "timeago": "4 days ago",
+        "timeago": "5 days ago",
         "run_url": "https://github.com/eustasy/.normal/actions/runs/51894096888"
       },
       {
@@ -30,9 +30,9 @@
         "conclusion": "success",
         "event": "dynamic",
         "branch": "main",
-        "last_run": "2026-12-30T17:32:32+00:00",
+        "last_run": "2026-12-31T17:32:28+00:00",
         "timeago": "2 hours ago",
-        "run_url": "https://github.com/eustasy/.normal/actions/runs/52803324940"
+        "run_url": "https://github.com/eustasy/.normal/actions/runs/53009086750"
       },
       {
         "name": "Normal: Release",
@@ -75,9 +75,9 @@
         "conclusion": "success",
         "event": "dynamic",
         "branch": "main",
-        "last_run": "2026-12-30T18:29:54+00:00",
-        "timeago": "1 hour ago",
-        "run_url": "https://github.com/eustasy/.releases/actions/runs/52813418944"
+        "last_run": "2026-12-31T20:04:15+00:00",
+        "timeago": "8 minutes ago",
+        "run_url": "https://github.com/eustasy/.releases/actions/runs/53030173644"
       },
       {
         "name": "Dependabot Updates",
@@ -114,9 +114,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "main",
-        "last_run": "2026-12-29T20:39:27+00:00",
-        "timeago": "23 hours ago",
-        "run_url": "https://github.com/eustasy/.releases/actions/runs/52609152450"
+        "last_run": "2026-12-30T20:06:24+00:00",
+        "timeago": "1 day ago",
+        "run_url": "https://github.com/eustasy/.releases/actions/runs/52830003876"
       },
       {
         "name": "Update: Community Checks",
@@ -128,7 +128,7 @@
         "event": "schedule",
         "branch": "main",
         "last_run": "2026-12-28T05:36:17+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/.releases/actions/runs/52232852272"
       },
       {
@@ -140,9 +140,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "main",
-        "last_run": "2026-12-30T19:27:59+00:00",
+        "last_run": "2026-12-31T19:47:47+00:00",
         "timeago": "25 minutes ago",
-        "run_url": "https://github.com/eustasy/.releases/actions/runs/52823514240"
+        "run_url": "https://github.com/eustasy/.releases/actions/runs/53028018281"
       },
       {
         "name": "Update: Labels",
@@ -154,7 +154,7 @@
         "event": "schedule",
         "branch": "main",
         "last_run": "2026-12-28T06:41:45+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/.releases/actions/runs/52241509022"
       },
       {
@@ -167,7 +167,7 @@
         "event": "schedule",
         "branch": "main",
         "last_run": "2026-12-28T07:09:34+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/.releases/actions/runs/52245383952"
       },
       {
@@ -179,9 +179,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "main",
-        "last_run": "2026-12-30T18:09:58+00:00",
+        "last_run": "2026-12-31T18:18:27+00:00",
         "timeago": "1 hour ago",
-        "run_url": "https://github.com/eustasy/.releases/actions/runs/52809928344"
+        "run_url": "https://github.com/eustasy/.releases/actions/runs/53015664044"
       },
       {
         "name": "Update: Merge Types",
@@ -193,7 +193,7 @@
         "event": "schedule",
         "branch": "main",
         "last_run": "2026-12-28T07:22:17+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/.releases/actions/runs/52247194127"
       },
       {
@@ -205,9 +205,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "main",
-        "last_run": "2026-12-30T19:49:14+00:00",
-        "timeago": "4 minutes ago",
-        "run_url": "https://github.com/eustasy/.releases/actions/runs/52827128154"
+        "last_run": "2026-12-31T20:03:50+00:00",
+        "timeago": "9 minutes ago",
+        "run_url": "https://github.com/eustasy/.releases/actions/runs/53030116611"
       },
       {
         "name": "Update: Unreleased Commits",
@@ -218,9 +218,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "main",
-        "last_run": "2026-12-30T18:29:12+00:00",
+        "last_run": "2026-12-31T18:50:12+00:00",
         "timeago": "1 hour ago",
-        "run_url": "https://github.com/eustasy/.releases/actions/runs/52813300252"
+        "run_url": "https://github.com/eustasy/.releases/actions/runs/53020131998"
       },
       {
         "name": "Update: Workflows",
@@ -231,9 +231,9 @@
         "conclusion": null,
         "event": "schedule",
         "branch": "main",
-        "last_run": "2026-12-30T19:53:37+00:00",
-        "timeago": "15 seconds ago",
-        "run_url": "https://github.com/eustasy/.releases/actions/runs/52827871932"
+        "last_run": "2026-12-31T20:12:42+00:00",
+        "timeago": "12 seconds ago",
+        "run_url": "https://github.com/eustasy/.releases/actions/runs/53031324393"
       },
       {
         "name": "pages-build-deployment",
@@ -244,9 +244,9 @@
         "conclusion": "success",
         "event": "dynamic",
         "branch": "main",
-        "last_run": "2026-12-30T18:29:53+00:00",
-        "timeago": "1 hour ago",
-        "run_url": "https://github.com/eustasy/.releases/actions/runs/52813417238"
+        "last_run": "2026-12-31T20:04:14+00:00",
+        "timeago": "8 minutes ago",
+        "run_url": "https://github.com/eustasy/.releases/actions/runs/53030172590"
       }
     ]
   },
@@ -277,7 +277,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-26T20:41:49+00:00",
-        "timeago": "3 days ago",
+        "timeago": "4 days ago",
         "run_url": "https://github.com/eustasy/.ui/actions/runs/52005816956"
       },
       {
@@ -290,7 +290,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-28T19:03:37+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/.ui/actions/runs/52364406635"
       },
       {
@@ -321,9 +321,9 @@
         "conclusion": "success",
         "event": "dynamic",
         "branch": "master",
-        "last_run": "2026-12-30T05:05:02+00:00",
+        "last_run": "2026-12-31T05:37:03+00:00",
         "timeago": "14 hours ago",
-        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52683866986"
+        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52909783180"
       },
       {
         "name": "Graphs CI",
@@ -334,9 +334,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "master",
-        "last_run": "2026-12-30T05:03:43+00:00",
-        "timeago": "14 hours ago",
-        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52683696411"
+        "last_run": "2026-12-31T05:07:32+00:00",
+        "timeago": "15 hours ago",
+        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52906184027"
       },
       {
         "name": "Response Time CI",
@@ -347,9 +347,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "master",
-        "last_run": "2026-12-30T03:12:59+00:00",
+        "last_run": "2026-12-31T03:22:56+00:00",
         "timeago": "16 hours ago",
-        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52669094261"
+        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52893387401"
       },
       {
         "name": "Setup CI",
@@ -373,9 +373,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "master",
-        "last_run": "2026-12-30T07:29:19+00:00",
+        "last_run": "2026-12-31T07:33:22+00:00",
         "timeago": "12 hours ago",
-        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52703352016"
+        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52924284837"
       },
       {
         "name": "Summary CI",
@@ -386,9 +386,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "master",
-        "last_run": "2026-12-30T04:00:30+00:00",
-        "timeago": "15 hours ago",
-        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52675443418"
+        "last_run": "2026-12-31T04:12:06+00:00",
+        "timeago": "16 hours ago",
+        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52899446527"
       },
       {
         "name": "Update Template CI",
@@ -399,9 +399,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "master",
-        "last_run": "2026-12-30T05:34:59+00:00",
+        "last_run": "2026-12-31T05:36:48+00:00",
         "timeago": "14 hours ago",
-        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52687833222"
+        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52909752085"
       },
       {
         "name": "Updates CI",
@@ -412,9 +412,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "master",
-        "last_run": "2026-12-30T10:12:27+00:00",
-        "timeago": "9 hours ago",
-        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52728376584"
+        "last_run": "2026-12-31T10:04:28+00:00",
+        "timeago": "10 hours ago",
+        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52944756797"
       },
       {
         "name": "Uptime CI",
@@ -425,9 +425,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "master",
-        "last_run": "2026-12-30T16:00:55+00:00",
-        "timeago": "3 hours ago",
-        "run_url": "https://github.com/eustasy/.uptime/actions/runs/52786756398"
+        "last_run": "2026-12-31T18:40:01+00:00",
+        "timeago": "1 hour ago",
+        "run_url": "https://github.com/eustasy/.uptime/actions/runs/53018711759"
       },
       {
         "name": "pages-build-deployment",
@@ -457,9 +457,9 @@
         "conclusion": "success",
         "event": "dynamic",
         "branch": "main",
-        "last_run": "2026-12-24T08:31:09+00:00",
-        "timeago": "6 days ago",
-        "run_url": "https://github.com/eustasy/Bubbly/actions/runs/51546141830"
+        "last_run": "2026-12-31T08:31:11+00:00",
+        "timeago": "11 hours ago",
+        "run_url": "https://github.com/eustasy/Bubbly/actions/runs/52931872381"
       },
       {
         "name": "Dependabot Updates",
@@ -588,7 +588,7 @@
         "event": "schedule",
         "branch": "main",
         "last_run": "2026-12-28T16:05:06+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/Bubbly/actions/runs/52332703764"
       },
       {
@@ -646,7 +646,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-29T17:40:30+00:00",
-        "timeago": "1 day ago",
+        "timeago": "2 days ago",
         "run_url": "https://github.com/eustasy/Colors.css/actions/runs/52577226214"
       },
       {
@@ -834,7 +834,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-28T17:15:38+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/Locksmith/actions/runs/52345431654"
       },
       {
@@ -847,7 +847,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-01T00:33:06+00:00",
-        "timeago": "4 weeks ago",
+        "timeago": "1 month ago",
         "run_url": "https://github.com/eustasy/Locksmith/actions/runs/46546126285"
       },
       {
@@ -925,7 +925,7 @@
         "event": "schedule",
         "branch": "main",
         "last_run": "2026-12-28T14:55:39+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/Locksmith/actions/runs/52320155620"
       },
       {
@@ -970,7 +970,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-25T15:14:48+00:00",
-        "timeago": "5 days ago",
+        "timeago": "6 days ago",
         "run_url": "https://github.com/eustasy/Phoenix/actions/runs/51805467657"
       },
       {
@@ -983,7 +983,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-01T01:23:35+00:00",
-        "timeago": "4 weeks ago",
+        "timeago": "1 month ago",
         "run_url": "https://github.com/eustasy/Phoenix/actions/runs/46552961002"
       },
       {
@@ -996,7 +996,7 @@
         "event": "push",
         "branch": "main",
         "last_run": "2026-12-01T02:31:16+00:00",
-        "timeago": "4 weeks ago",
+        "timeago": "1 month ago",
         "run_url": "https://github.com/eustasy/Phoenix/actions/runs/46561699905"
       },
       {
@@ -1087,7 +1087,7 @@
         "event": "schedule",
         "branch": "main",
         "last_run": "2026-12-28T15:18:47+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/Phoenix/actions/runs/52324384413"
       },
       {
@@ -1126,7 +1126,7 @@
         "event": "push",
         "branch": "main",
         "last_run": "2026-12-01T02:31:16+00:00",
-        "timeago": "4 weeks ago",
+        "timeago": "1 month ago",
         "run_url": "https://github.com/eustasy/Phoenix/actions/runs/46561699662"
       },
       {
@@ -1152,7 +1152,7 @@
         "event": "push",
         "branch": "main",
         "last_run": "2026-12-01T02:31:16+00:00",
-        "timeago": "4 weeks ago",
+        "timeago": "1 month ago",
         "run_url": "https://github.com/eustasy/Phoenix/actions/runs/46561699695"
       }
     ]
@@ -1168,11 +1168,11 @@
         "state": "active",
         "status": "completed",
         "conclusion": "success",
-        "event": "push",
-        "branch": "main",
-        "last_run": "2026-12-25T05:57:31+00:00",
-        "timeago": "5 days ago",
-        "run_url": "https://github.com/eustasy/apple-silicon/actions/runs/51735679844"
+        "event": "pull_request",
+        "branch": "dependabot/npm_and_yarn/markdown-it-14.5.0",
+        "last_run": "2026-12-31T19:46:38+00:00",
+        "timeago": "26 minutes ago",
+        "run_url": "https://github.com/eustasy/apple-silicon/actions/runs/53027865400"
       },
       {
         "name": "CodeQL",
@@ -1184,7 +1184,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-28T04:12:27+00:00",
-        "timeago": "2 days ago",
+        "timeago": "3 days ago",
         "run_url": "https://github.com/eustasy/apple-silicon/actions/runs/52222399204"
       },
       {
@@ -1196,9 +1196,9 @@
         "conclusion": "success",
         "event": "dynamic",
         "branch": "main",
-        "last_run": "2026-12-25T05:56:32+00:00",
-        "timeago": "5 days ago",
-        "run_url": "https://github.com/eustasy/apple-silicon/actions/runs/51735562263"
+        "last_run": "2026-12-31T19:42:00+00:00",
+        "timeago": "30 minutes ago",
+        "run_url": "https://github.com/eustasy/apple-silicon/actions/runs/53027249529"
       },
       {
         "name": "Validate Formatting",
@@ -1207,11 +1207,11 @@
         "state": "active",
         "status": "completed",
         "conclusion": "success",
-        "event": "push",
-        "branch": "main",
-        "last_run": "2026-12-25T05:57:31+00:00",
-        "timeago": "5 days ago",
-        "run_url": "https://github.com/eustasy/apple-silicon/actions/runs/51735680001"
+        "event": "pull_request",
+        "branch": "dependabot/npm_and_yarn/markdown-it-14.5.0",
+        "last_run": "2026-12-31T19:46:38+00:00",
+        "timeago": "26 minutes ago",
+        "run_url": "https://github.com/eustasy/apple-silicon/actions/runs/53027865396"
       }
     ]
   },
@@ -1228,9 +1228,9 @@
         "conclusion": "success",
         "event": "dynamic",
         "branch": "main",
-        "last_run": "2026-12-24T07:10:31+00:00",
-        "timeago": "6 days ago",
-        "run_url": "https://github.com/eustasy/authenticatron/actions/runs/51533313863"
+        "last_run": "2026-12-31T07:10:31+00:00",
+        "timeago": "13 hours ago",
+        "run_url": "https://github.com/eustasy/authenticatron/actions/runs/52921327902"
       },
       {
         "name": "Dependabot Updates",
@@ -1242,7 +1242,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-01T08:32:10+00:00",
-        "timeago": "4 weeks ago",
+        "timeago": "1 month ago",
         "run_url": "https://github.com/eustasy/authenticatron/actions/runs/46607835849"
       },
       {
@@ -1352,7 +1352,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-26T08:52:07+00:00",
-        "timeago": "4 days ago",
+        "timeago": "5 days ago",
         "run_url": "https://github.com/eustasy/browning/actions/runs/51924355936"
       },
       {
@@ -1453,9 +1453,9 @@
         "conclusion": "success",
         "event": "dynamic",
         "branch": "cf-pages",
-        "last_run": "2026-12-30T19:47:05+00:00",
-        "timeago": "6 minutes ago",
-        "run_url": "https://github.com/eustasy/eustasy.org/actions/runs/52826766622"
+        "last_run": "2026-12-31T17:59:15+00:00",
+        "timeago": "2 hours ago",
+        "run_url": "https://github.com/eustasy/eustasy.org/actions/runs/53012864882"
       },
       {
         "name": "Dependabot Updates",
@@ -1505,9 +1505,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "cf-pages",
-        "last_run": "2026-12-30T13:58:42+00:00",
-        "timeago": "5 hours ago",
-        "run_url": "https://github.com/eustasy/eustasy.org/actions/runs/52764922145"
+        "last_run": "2026-12-31T12:04:32+00:00",
+        "timeago": "8 hours ago",
+        "run_url": "https://github.com/eustasy/eustasy.org/actions/runs/52961306989"
       },
       {
         "name": "Refresh discussions data",
@@ -1518,9 +1518,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "cf-pages",
-        "last_run": "2026-12-30T19:46:39+00:00",
-        "timeago": "7 minutes ago",
-        "run_url": "https://github.com/eustasy/eustasy.org/actions/runs/52826696625"
+        "last_run": "2026-12-31T17:58:48+00:00",
+        "timeago": "2 hours ago",
+        "run_url": "https://github.com/eustasy/eustasy.org/actions/runs/53012807064"
       },
       {
         "name": "Refresh repos data",
@@ -1531,9 +1531,9 @@
         "conclusion": "success",
         "event": "schedule",
         "branch": "cf-pages",
-        "last_run": "2026-12-30T13:42:25+00:00",
+        "last_run": "2026-12-31T13:55:38+00:00",
         "timeago": "6 hours ago",
-        "run_url": "https://github.com/eustasy/eustasy.org/actions/runs/52762208097"
+        "run_url": "https://github.com/eustasy/eustasy.org/actions/runs/52977023745"
       }
     ]
   },
@@ -1570,7 +1570,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-25T09:00:32+00:00",
-        "timeago": "5 days ago",
+        "timeago": "6 days ago",
         "run_url": "https://github.com/eustasy/jQuery.leanModal2/actions/runs/51759419847"
       },
       {
@@ -1583,7 +1583,7 @@
         "event": "dynamic",
         "branch": "main",
         "last_run": "2026-12-01T01:43:20+00:00",
-        "timeago": "4 weeks ago",
+        "timeago": "1 month ago",
         "run_url": "https://github.com/eustasy/jQuery.leanModal2/actions/runs/46555580701"
       },
       {
@@ -1692,9 +1692,9 @@
         "conclusion": "success",
         "event": "push",
         "branch": "cf-pages",
-        "last_run": "2026-12-01T04:07:12+00:00",
-        "timeago": "4 weeks ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/46573429836"
+        "last_run": "2026-12-31T20:08:04+00:00",
+        "timeago": "4 minutes ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/53030699652"
       },
       {
         "name": "CodeQL",
@@ -1705,9 +1705,9 @@
         "conclusion": "success",
         "event": "dynamic",
         "branch": "cf-pages",
-        "last_run": "2026-12-24T09:44:25+00:00",
-        "timeago": "6 days ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/51558370416"
+        "last_run": "2026-12-31T20:08:03+00:00",
+        "timeago": "4 minutes ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/53030698657"
       },
       {
         "name": "Dependabot Updates",
@@ -1715,12 +1715,12 @@
         "slug": "dependabot/dependabot-updates",
         "state": "active",
         "status": "completed",
-        "conclusion": "failure",
+        "conclusion": "success",
         "event": "dynamic",
         "branch": "cf-pages",
-        "last_run": "2026-12-01T03:28:05+00:00",
-        "timeago": "4 weeks ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/46568726985"
+        "last_run": "2026-12-31T13:32:48+00:00",
+        "timeago": "6 hours ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/52973778893"
       },
       {
         "name": "Normal: Actions",
@@ -1729,11 +1729,11 @@
         "state": "active",
         "status": "completed",
         "conclusion": "success",
-        "event": "pull_request",
-        "branch": "maintenance-2026-11",
-        "last_run": "2026-11-12T19:55:16+00:00",
-        "timeago": "1 month ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/43295064047"
+        "event": "push",
+        "branch": "cf-pages",
+        "last_run": "2026-12-31T13:25:27+00:00",
+        "timeago": "6 hours ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/52972728667"
       },
       {
         "name": "Normal: CSS/SCSS",
@@ -1742,24 +1742,11 @@
         "state": "active",
         "status": "completed",
         "conclusion": "success",
-        "event": "pull_request",
-        "branch": "maintenance-2026-11",
-        "last_run": "2026-11-12T19:55:16+00:00",
-        "timeago": "1 month ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/43295065123"
-      },
-      {
-        "name": "Normal: Env",
-        "file": "env.yml",
-        "slug": "env.yml",
-        "state": "active",
-        "status": "completed",
-        "conclusion": "success",
         "event": "push",
         "branch": "cf-pages",
-        "last_run": "2026-10-29T07:45:27+00:00",
-        "timeago": "2 months ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/40837476274"
+        "last_run": "2026-12-31T13:25:27+00:00",
+        "timeago": "6 hours ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/52972728658"
       },
       {
         "name": "Normal: HTML",
@@ -1768,11 +1755,11 @@
         "state": "active",
         "status": "completed",
         "conclusion": "success",
-        "event": "pull_request",
-        "branch": "maintenance-2026-11",
-        "last_run": "2026-11-12T19:55:16+00:00",
-        "timeago": "1 month ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/43295064895"
+        "event": "push",
+        "branch": "cf-pages",
+        "last_run": "2026-12-31T13:25:27+00:00",
+        "timeago": "6 hours ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/52972728687"
       },
       {
         "name": "Normal: JS / TS",
@@ -1781,11 +1768,11 @@
         "state": "active",
         "status": "completed",
         "conclusion": "success",
-        "event": "pull_request",
-        "branch": "maintenance-2026-11",
-        "last_run": "2026-11-12T19:55:16+00:00",
-        "timeago": "1 month ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/43295064332"
+        "event": "push",
+        "branch": "cf-pages",
+        "last_run": "2026-12-31T18:34:56+00:00",
+        "timeago": "1 hour ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/53018008775"
       },
       {
         "name": "Normal: JSON",
@@ -1796,9 +1783,9 @@
         "conclusion": "success",
         "event": "push",
         "branch": "cf-pages",
-        "last_run": "2026-12-01T04:07:12+00:00",
-        "timeago": "4 weeks ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/46573429874"
+        "last_run": "2026-12-31T13:32:09+00:00",
+        "timeago": "6 hours ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/52973684913"
       },
       {
         "name": "Normal: Markdown",
@@ -1807,11 +1794,11 @@
         "state": "active",
         "status": "completed",
         "conclusion": "success",
-        "event": "pull_request",
-        "branch": "maintenance-2026-11",
-        "last_run": "2026-11-12T19:55:16+00:00",
-        "timeago": "1 month ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/43295064959"
+        "event": "push",
+        "branch": "cf-pages",
+        "last_run": "2026-12-31T20:08:04+00:00",
+        "timeago": "4 minutes ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/53030699610"
       },
       {
         "name": "Normal: SQL",
@@ -1820,11 +1807,11 @@
         "state": "active",
         "status": "completed",
         "conclusion": "success",
-        "event": "pull_request",
-        "branch": "maintenance-2026-11",
-        "last_run": "2026-11-12T19:55:16+00:00",
-        "timeago": "1 month ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/43295064831"
+        "event": "push",
+        "branch": "cf-pages",
+        "last_run": "2026-12-31T18:34:56+00:00",
+        "timeago": "1 hour ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/53018008805"
       },
       {
         "name": "Normal: Security",
@@ -1832,12 +1819,12 @@
         "slug": "security.yml",
         "state": "active",
         "status": "completed",
-        "conclusion": "success",
+        "conclusion": "failure",
         "event": "push",
         "branch": "cf-pages",
-        "last_run": "2026-12-01T04:07:12+00:00",
-        "timeago": "4 weeks ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/46573429777"
+        "last_run": "2026-12-31T20:08:04+00:00",
+        "timeago": "4 minutes ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/53030699612"
       },
       {
         "name": "Test: JS / TS",
@@ -1848,9 +1835,9 @@
         "conclusion": "success",
         "event": "push",
         "branch": "cf-pages",
-        "last_run": "2026-12-01T04:07:12+00:00",
-        "timeago": "4 weeks ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/46573429782"
+        "last_run": "2026-12-31T18:34:56+00:00",
+        "timeago": "1 hour ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/53018008852"
       },
       {
         "name": "Type: TS",
@@ -1861,9 +1848,9 @@
         "conclusion": "success",
         "event": "push",
         "branch": "cf-pages",
-        "last_run": "2026-12-01T04:07:12+00:00",
-        "timeago": "4 weeks ago",
-        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/46573429805"
+        "last_run": "2026-12-31T18:34:56+00:00",
+        "timeago": "1 hour ago",
+        "run_url": "https://github.com/eustasy/puff-serverless/actions/runs/53018008836"
       }
     ]
   }
