@@ -35,15 +35,15 @@
     author: actions
     behind_by: null
     is_default: true
-    last_commit: '2026-12-30T19:57:52+00:00'
+    last_commit: '2026-12-31T20:16:55+00:00'
     message: 'Update: Workflows'
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 70c3da0886e03e7c6790c0f4945d1140d9d32fea
-    timeago: 8 minutes ago
+    sha: 6af6a8235a7d3544a6de803aec6c489c855e77c5
+    timeago: 10 minutes ago
   default_branch: main
   name: .releases
 - branches:
@@ -67,15 +67,15 @@
     author: Upptime Bot
     behind_by: null
     is_default: true
-    last_commit: '2026-12-30T05:04:58+00:00'
-    message: ':bento: Update graphs [skip ci]'
+    last_commit: '2026-12-31T05:37:00+00:00'
+    message: ':arrow_up: Update @upptime to v1.46.6'
     name: master
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 5b9de20d0c9a458a6e05e21a869b14166ed68964
-    timeago: 15 hours ago
+    sha: 754c5e24a301933a895956d0d58054f2353cb892
+    timeago: 14 hours ago
   - ahead_by: null
     author: Upptime Bot
     behind_by: null
@@ -91,7 +91,7 @@
     timeago: 1 month ago
   - ahead_by: 0
     author: Lewis Goddard
-    behind_by: 959
+    behind_by: 984
     is_default: false
     last_commit: '2026-11-22T01:53:10+00:00'
     message: Replace Upptime sample text on the status page
@@ -166,7 +166,7 @@
     pull_state: null
     pull_url: null
     sha: 28d7db1eb93ecbc18bd93a835e718e1d50373638
-    timeago: 4 weeks ago
+    timeago: 1 month ago
   - ahead_by: 26
     author: Lewis Goddard
     behind_by: 579
@@ -208,7 +208,59 @@
     pull_state: null
     pull_url: null
     sha: beceecec52286dea71f2de3eda9b32d5706acc7c
-    timeago: 5 days ago
+    timeago: 6 days ago
+  - ahead_by: 1
+    author: dependabot[bot]
+    behind_by: 0
+    is_default: false
+    last_commit: '2026-12-31T19:46:22+00:00'
+    message: Bump get-intrinsic from 1.3.0 to 1.3.2
+    name: dependabot/npm_and_yarn/get-intrinsic-1.3.2
+    protected: false
+    pull_number: 71
+    pull_state: open
+    pull_url: https://github.com/eustasy/apple-silicon/pull/71
+    sha: d6c3a66f35c23da0cbe66a539e3a0eb37e6f70c1
+    timeago: 40 minutes ago
+  - ahead_by: 1
+    author: dependabot[bot]
+    behind_by: 0
+    is_default: false
+    last_commit: '2026-12-31T19:44:54+00:00'
+    message: Bump linkify-it from 5.0.4 to 5.0.5
+    name: dependabot/npm_and_yarn/linkify-it-5.0.5
+    protected: false
+    pull_number: 70
+    pull_state: open
+    pull_url: https://github.com/eustasy/apple-silicon/pull/70
+    sha: 0d946c3d2b1143f62c1ee755226be58a4c7b35c4
+    timeago: 42 minutes ago
+  - ahead_by: 1
+    author: dependabot[bot]
+    behind_by: 0
+    is_default: false
+    last_commit: '2026-12-31T19:46:33+00:00'
+    message: Bump markdown-it from 14.3.4 to 14.5.0
+    name: dependabot/npm_and_yarn/markdown-it-14.5.0
+    protected: false
+    pull_number: 72
+    pull_state: open
+    pull_url: https://github.com/eustasy/apple-silicon/pull/72
+    sha: 279cd3eb6bba91302d8da965ae4921aaa2a8d43b
+    timeago: 40 minutes ago
+  - ahead_by: 1
+    author: dependabot[bot]
+    behind_by: 0
+    is_default: false
+    last_commit: '2026-12-31T19:44:36+00:00'
+    message: Bump the npm-patching group with 4 updates
+    name: dependabot/npm_and_yarn/npm-patching-a58e0409b9
+    protected: false
+    pull_number: 69
+    pull_state: open
+    pull_url: https://github.com/eustasy/apple-silicon/pull/69
+    sha: 2408cdddd571c872ac301fc8f3501b831a04b139
+    timeago: 42 minutes ago
   default_branch: main
   name: apple-silicon
 - branches:
@@ -264,15 +316,15 @@
     author: github-actions[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-30T19:47:02+00:00'
+    last_commit: '2026-12-31T17:59:12+00:00'
     message: 'chore(data): refresh discussions snapshot'
     name: cf-pages
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: e185503b0ae66938fbae67b4944dca454b441531
-    timeago: 19 minutes ago
+    sha: 3cc3822c224b03a7097cad74a0a00c296064871d
+    timeago: 2 hours ago
   default_branch: cf-pages
   name: eustasy.org
 - branches:
@@ -309,30 +361,17 @@
   name: jQuery.leanModal2
 - branches:
   - ahead_by: null
-    author: dependabot[bot]
+    author: Lewis Goddard
     behind_by: null
     is_default: true
-    last_commit: '2026-12-01T04:07:08+00:00'
-    message: Bump @babel/parser from 7.29.11 to 7.29.15 (#153)
+    last_commit: '2026-12-31T20:08:01+00:00'
+    message: Plan a sidebar, My apps and operator pages for Phase 11. (#164)
     name: cf-pages
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 1de65278eb7aba3cf8a5df046d2abd5a0241da3e
-    timeago: 4 weeks ago
-  - ahead_by: 4
-    author: Lewis Goddard
-    behind_by: 4
-    is_default: false
-    last_commit: '2026-11-12T19:55:03+00:00'
-    message: Describe current behaviour in comments and docs.
-    name: maintenance-2026-11
-    protected: false
-    pull_number: 149
-    pull_state: open
-    pull_url: https://github.com/eustasy/puff-serverless/pull/149
-    sha: fa30c3d22dafc4d60b2f8b9e82de13b8c004ec9d
-    timeago: 1 month ago
+    sha: 171f3dfe5298ce6282a46e12a1e27d43231c9eec
+    timeago: 19 minutes ago
   default_branch: cf-pages
   name: puff-serverless
