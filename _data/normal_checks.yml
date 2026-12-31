@@ -64,5 +64,5 @@
   status: behind
 - default_branch: cf-pages
   name: puff-serverless
-  normal_checks: '5.0'
-  status: behind
+  normal_checks: '5.1'
+  status: current

@@ -98,7 +98,7 @@
   {
     "name": "puff-serverless",
     "default_branch": "cf-pages",
-    "normal_checks": "5.0",
-    "status": "behind"
+    "normal_checks": "5.1",
+    "status": "current"
   }
 ]
