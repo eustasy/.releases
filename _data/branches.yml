@@ -35,15 +35,15 @@
     author: actions
     behind_by: null
     is_default: true
-    last_commit: '2026-12-31T20:16:55+00:00'
+    last_commit: '2027-01-01T20:33:22+00:00'
     message: 'Update: Workflows'
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 6af6a8235a7d3544a6de803aec6c489c855e77c5
-    timeago: 10 minutes ago
+    sha: 2685891ff6e325711e614a5872b1763b09aeeb2d
+    timeago: 9 minutes ago
   default_branch: main
   name: .releases
 - branches:
@@ -67,15 +67,15 @@
     author: Upptime Bot
     behind_by: null
     is_default: true
-    last_commit: '2026-12-31T05:37:00+00:00'
-    message: ':arrow_up: Update @upptime to v1.46.6'
+    last_commit: '2027-01-01T05:32:33+00:00'
+    message: ':bento: Update graphs [skip ci]'
     name: master
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 754c5e24a301933a895956d0d58054f2353cb892
-    timeago: 14 hours ago
+    sha: bb99b1d4dfcca91d6955a4c3103c18d26655af38
+    timeago: 15 hours ago
   - ahead_by: null
     author: Upptime Bot
     behind_by: null
@@ -91,7 +91,7 @@
     timeago: 1 month ago
   - ahead_by: 0
     author: Lewis Goddard
-    behind_by: 984
+    behind_by: 1008
     is_default: false
     last_commit: '2026-11-22T01:53:10+00:00'
     message: Replace Upptime sample text on the status page
@@ -158,18 +158,18 @@
     author: dependabot[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-01T02:31:12+00:00'
-    message: Bump qltysh/qlty-action/coverage (#98)
+    last_commit: '2027-01-01T10:27:46+00:00'
+    message: Update sentry/sentry requirement from ^4.31 to ^5.0 (#101)
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 28d7db1eb93ecbc18bd93a835e718e1d50373638
-    timeago: 1 month ago
+    sha: 8cb72c228c7e33efa04f37f9690b1fddaab7394a
+    timeago: 10 hours ago
   - ahead_by: 26
     author: Lewis Goddard
-    behind_by: 579
+    behind_by: 581
     is_default: false
     last_commit: '2026-07-15T11:06:45+00:00'
     message: v3.2.2
@@ -182,7 +182,7 @@
     timeago: 5 months ago
   - ahead_by: 1
     author: Lewis Goddard
-    behind_by: 2
+    behind_by: 4
     is_default: false
     last_commit: '2026-11-29T14:21:27+00:00'
     message: 'Feature: Trusted IPs can add torrents on announce to a closed tracker'
@@ -200,67 +200,15 @@
     author: dependabot[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-25T05:57:27+00:00'
-    message: Bump domutils and @11ty/eleventy (#65)
+    last_commit: '2026-12-31T20:55:56+00:00'
+    message: Bump markdown-it from 14.3.4 to 14.5.0 (#72)
     name: main
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: beceecec52286dea71f2de3eda9b32d5706acc7c
-    timeago: 6 days ago
-  - ahead_by: 1
-    author: dependabot[bot]
-    behind_by: 0
-    is_default: false
-    last_commit: '2026-12-31T19:46:22+00:00'
-    message: Bump get-intrinsic from 1.3.0 to 1.3.2
-    name: dependabot/npm_and_yarn/get-intrinsic-1.3.2
-    protected: false
-    pull_number: 71
-    pull_state: open
-    pull_url: https://github.com/eustasy/apple-silicon/pull/71
-    sha: d6c3a66f35c23da0cbe66a539e3a0eb37e6f70c1
-    timeago: 40 minutes ago
-  - ahead_by: 1
-    author: dependabot[bot]
-    behind_by: 0
-    is_default: false
-    last_commit: '2026-12-31T19:44:54+00:00'
-    message: Bump linkify-it from 5.0.4 to 5.0.5
-    name: dependabot/npm_and_yarn/linkify-it-5.0.5
-    protected: false
-    pull_number: 70
-    pull_state: open
-    pull_url: https://github.com/eustasy/apple-silicon/pull/70
-    sha: 0d946c3d2b1143f62c1ee755226be58a4c7b35c4
-    timeago: 42 minutes ago
-  - ahead_by: 1
-    author: dependabot[bot]
-    behind_by: 0
-    is_default: false
-    last_commit: '2026-12-31T19:46:33+00:00'
-    message: Bump markdown-it from 14.3.4 to 14.5.0
-    name: dependabot/npm_and_yarn/markdown-it-14.5.0
-    protected: false
-    pull_number: 72
-    pull_state: open
-    pull_url: https://github.com/eustasy/apple-silicon/pull/72
-    sha: 279cd3eb6bba91302d8da965ae4921aaa2a8d43b
-    timeago: 40 minutes ago
-  - ahead_by: 1
-    author: dependabot[bot]
-    behind_by: 0
-    is_default: false
-    last_commit: '2026-12-31T19:44:36+00:00'
-    message: Bump the npm-patching group with 4 updates
-    name: dependabot/npm_and_yarn/npm-patching-a58e0409b9
-    protected: false
-    pull_number: 69
-    pull_state: open
-    pull_url: https://github.com/eustasy/apple-silicon/pull/69
-    sha: 2408cdddd571c872ac301fc8f3501b831a04b139
-    timeago: 42 minutes ago
+    sha: bc3111768d02b78f364f4423179e0c77cd7ec425
+    timeago: 23 hours ago
   default_branch: main
   name: apple-silicon
 - branches:
@@ -316,15 +264,15 @@
     author: github-actions[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-31T17:59:12+00:00'
+    last_commit: '2027-01-01T16:50:46+00:00'
     message: 'chore(data): refresh discussions snapshot'
     name: cf-pages
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 3cc3822c224b03a7097cad74a0a00c296064871d
-    timeago: 2 hours ago
+    sha: bc5f6a964e83dfb93068d187439ff4aea30a8282
+    timeago: 3 hours ago
   default_branch: cf-pages
   name: eustasy.org
 - branches:
@@ -361,17 +309,17 @@
   name: jQuery.leanModal2
 - branches:
   - ahead_by: null
-    author: Lewis Goddard
+    author: dependabot[bot]
     behind_by: null
     is_default: true
-    last_commit: '2026-12-31T20:08:01+00:00'
-    message: Plan a sidebar, My apps and operator pages for Phase 11. (#164)
+    last_commit: '2027-01-01T09:40:52+00:00'
+    message: Bump magic-string from 1.5.3 to 1.5.4 in the npm-patching group (#166)
     name: cf-pages
     protected: false
     pull_number: null
     pull_state: null
     pull_url: null
-    sha: 171f3dfe5298ce6282a46e12a1e27d43231c9eec
-    timeago: 19 minutes ago
+    sha: 7aaef442ffb34b9e90750434435e32f656d7f93c
+    timeago: 11 hours ago
   default_branch: cf-pages
   name: puff-serverless
