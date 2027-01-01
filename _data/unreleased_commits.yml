@@ -1005,7 +1005,7 @@
 - branches:
   - is_default: true
     name: main
-    new_commits: 3
+    new_commits: 5
     release:
       body: "Minor update introducing customizable branding for the public pages,\
         \ and an admin panel that can be hosted under alternative paths and filenames.\n\
@@ -2761,7 +2761,7 @@
       \r\n**Full Changelog**: https://github.com/eustasy/jQuery.leanModal2/compare/2.6.3...2.6.4"
     href: https://github.com/eustasy/jQuery.leanModal2/releases/tag/2.6.4
     release_date: '2026-05-03T01:50:17+00:00'
-    timeago: 7 months ago
+    timeago: 8 months ago
     title: Julian - with Patch 4
     version: 2.6.4
   - body: '- Move all CSS to a block'

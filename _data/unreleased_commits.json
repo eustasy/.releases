@@ -637,7 +637,7 @@
       {
         "name": "main",
         "is_default": true,
-        "new_commits": 3,
+        "new_commits": 5,
         "release": {
           "version": "v5.1",
           "release_date": "2026-10-31T02:21:57+00:00",
@@ -1248,7 +1248,7 @@
       {
         "version": "2.6.4",
         "release_date": "2026-05-03T01:50:17+00:00",
-        "timeago": "7 months ago",
+        "timeago": "8 months ago",
         "title": "Julian - with Patch 4",
         "body": "- Fix #17: Mobile view is not optimized.\r\n- Fix #10: Documentation doesn't mention how modals are linked.\r\n- Fix #8: Documentation doesn't mention embedding from jsDelivr.\r\n- Security: DOM text reinterpreted as HTML.\r\n\r\n**Full Changelog**: https://github.com/eustasy/jQuery.leanModal2/compare/2.6.3...2.6.4",
         "href": "https://github.com/eustasy/jQuery.leanModal2/releases/tag/2.6.4"
